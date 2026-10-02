@@ -1,93 +1,116 @@
-# ICC612 - UX Design
+# Tu Salud
 
+**ICC612 - User Experience Design | 2026/2**
 
+Tu Salud is a mobile application concept that supports adult patients and authorized caregivers during a prolonged surgical waiting period in Chile. The project focuses on helping people understand the information provided by their healthcare institution, keep track of pending requirements, and recognize when they need to act or continue waiting.
 
-## Getting started
+This repository documents the current UX design work: the project introduction, Value Proposition Canvas, and three Persona Canvases.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+## Index
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+- [1. Introduction](#1-introduction)
+  - [1.1 The problem](#11-the-problem)
+  - [1.2 Our solution](#12-our-solution)
+  - [1.3 Team and roles](#13-team-and-roles)
+- [2. UXD design process](#2-uxd-design-process)
+  - [2.1 Strategy Plane](#21-strategy-plane)
+    - [2.1.1 Value Proposition Canvas](#211-value-proposition-canvas)
+    - [2.1.2 Persona Canvas](#212-persona-canvas)
 
-## Add your files
+## 1. Introduction
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+### 1.1 The problem
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/proyectos-dci/2026-2/icc612-ux-design.git
-git branch -M main
-git push -uf origin main
-```
+Patients on a surgical waiting list may spend long periods without clearly understanding the current stage of their case, which examinations or documents are still required, or what they should do before receiving a confirmed appointment. Information can be difficult to interpret or spread across calls, documents, and visits to the healthcare institution.
 
-## Integrate with your tools
+This uncertainty can make preparation and everyday planning harder. A patient with limited digital experience may need family support to understand the available information. An authorized caregiver may need to coordinate documents, examinations, and transportation while working. Other patients may need to arrange leave from work and avoid travelling to the hospital solely to ask about their case.
 
-* [Set up project integrations](https://gitlab.com/proyectos-dci/2026-2/icc612-ux-design/-/settings/integrations)
+The project therefore addresses a communication need throughout the waiting period: helping patients and caregivers understand what is confirmed, what remains pending, and when an action is required. Its initial problem definition and user profiles are design hypotheses that still require validation with patients, caregivers, and healthcare staff.
 
-## Collaborate with your team
+### 1.2 Our solution
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+**Tu Salud** proposes an accessible mobile experience that brings together understandable, institution-confirmed information about the surgical waiting process. Its intended value is to support preparation and reduce uncertainty, time spent seeking clarification, and unnecessary travel to request information.
 
-## Test and Deploy
+The proposed experience would allow users to:
 
-Use the built-in continuous integration in GitLab.
+- **Understand their current stage:** consult the stage reported by the healthcare institution, its meaning, the information source, and the date of the latest review.
+- **Identify the next step:** see the action communicated by the hospital and understand when there are no pending actions and they should continue waiting.
+- **Review pending requirements:** identify examinations and documents requested for their case and consult guidance on how to complete them.
+- **Keep track of confirmed appointments and reminders:** distinguish appointments assigned by the institution from personal reminders.
+- **Find answers and contact information:** consult frequently asked questions and identify the appropriate channel for clarification or support.
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+The proposal also considers caregivers who assist a patient with their authorization, while respecting the patient's autonomy. Surgical dates would only be presented when confirmed by the institution. The source and maintenance of case information still need to be defined with the participating healthcare institution.
 
-***
+### 1.3 Team and roles
 
-# Editing this README
+- Joaquin Arriagada
+- Jonathan Chavez
+- Lucas Colomera
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+Team roles have yet to be defined.
 
-## Suggestions for a good README
+## 2. UXD design process
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+The current documentation focuses on the **Strategy Plane**, where the team connects the intended value of Tu Salud with the needs, difficulties, and contexts of its users. The Value Proposition Canvas and Persona Canvases provide the initial foundation for these design decisions.
 
-## Name
-Choose a self-explaining name for your project.
+### 2.1 Strategy Plane
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+The strategy centers on **adult patients on a surgical waiting list in Chile and the authorized caregivers who support them**. The aim is to make institutional information understandable and useful throughout the waiting period, including periods when the case has no new updates.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+The initial design priorities are:
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+- Explain the current stage and the meaning of the information available.
+- Make pending requirements and the next communicated action easy to identify.
+- Distinguish confirmed information from details that are not yet available.
+- Support people with different levels of digital confidence and family assistance.
+- Provide clear guidance and contact options for questions that require clarification.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+These priorities are represented in the following artifacts. Expected benefits remain objectives to evaluate through subsequent research.
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+#### 2.1.1 Value Proposition Canvas
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+The **Value Proposition Canvas** connects the jobs, pains, and gains of the target users with the proposed features, pain relievers, and gain creators of Tu Salud.
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+The user profile identifies three central jobs: understanding the current stage of the surgical wait, knowing when to act and whom to contact, and keeping the requested requirements up to date. Its main pains are uncertainty about the case, unfamiliarity with the prerequisites, and travelling solely to request a status update. The expected gains are greater peace of mind, less time spent asking for information, and lower travel expenses.
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+The value map responds through clear explanations of the reported stage, case-specific pending requirements, information with a source and review date, notices that explain a change and the next action, a consultable history of changes, and guidance for resolving questions remotely.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+![Tu Salud Value Proposition Canvas: user jobs, pains and gains connected with proposed features, pain relievers and gain creators](docs/value-proposition-canvas.png)
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+*Value Proposition Canvas for Tu Salud. The original visual artifact is in Spanish.*
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+The canvas guides the proposal toward understandable status information, preparation, and support. Clear communication must remain useful even when the patient is still waiting and no surgical date has been confirmed.
 
-## License
-For open source projects, say how it is licensed.
+#### 2.1.2 Persona Canvas
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+The three **Persona Canvases** describe different contexts of use rather than a single average user. They capture demographic context, technology use, personal circumstances, motivations, goals, scenarios, and actions relevant to the project.
+
+At this stage, these profiles are **working personas based on design assumptions**, pending validation through user research. They help the team consider differences in digital confidence, caregiver responsibilities, and work constraints.
+
+| Persona | Context | Main need | Initial design implication |
+|---|---|---|---|
+| **Gesvan Nualart** | A 74-year-old retired patient in Temuco with very basic mobile phone skills and close family contact. | Understand the stage of her surgical case and the documents she needs to prepare from home. | Use clear language, few steps, readable information, and accessible support. |
+| **Camila Soto** | A 35-year-old administrative worker in Padre Las Casas, and her mother's authorized caregiver. She works full time and coordinates appointments, documents, and transport. | Support the surgical process without losing information or overlooking pending tasks, while respecting her mother's autonomy. | Make the patient's case, pending actions, confirmed appointments, and contact options easy to recognize. |
+| **Mario Choquehuanca** | A 52-year-old academic in Temuco with a strict work schedule and responsibility for supporting his household. | Understand his waiting stage and prerequisites so he can organize examinations and work leave. | Distinguish confirmed actions from information that is not yet available, and provide guidance before unnecessary travel. |
+
+**Persona 1 - Gesvan Nualart**
+
+Gesvan represents a patient who needs understandable information and support for using a mobile service. Her canvas emphasizes checking the process from home and identifying the documentation needed for surgery.
+
+![Persona Canvas 1: Gesvan Nualart, an older patient with very basic mobile skills who needs clear status and requirement information](docs/persona-canvas-01.png)
+
+**Persona 2 - Camila Soto**
+
+Camila represents the coordination needs of an authorized family caregiver. Her canvas highlights balancing work with support for her mother, following pending tasks, and seeking clarification from the hospital when a problem remains unresolved.
+
+![Persona Canvas 2: Camila Soto, an authorized caregiver who coordinates information, documents, appointments and transport for her mother](docs/persona-canvas-02.png)
+
+**Persona 3 - Mario Choquehuanca**
+
+Mario represents a patient whose waiting experience is affected by work commitments and the cost of obtaining unclear information. His canvas focuses on preparing requirements, retaining orders and results, and arranging work leave when an appointment is confirmed.
+
+![Persona Canvas 3: Mario Choquehuanca, a working patient who needs confirmed information to prepare requirements and organize work leave](docs/persona-canvas-03.png)
+
+*The Persona Canvases are preserved in their original Spanish-language exports.*
+
+Together, the profiles guide Tu Salud toward a clear and accessible experience: patients need to understand their own situation, caregivers need to coordinate support with authorization, and working users need reliable information to plan their next action.
