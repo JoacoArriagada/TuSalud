@@ -4,7 +4,7 @@
 
 Tu Salud is a mobile application concept that supports adult patients and authorized caregivers during a prolonged surgical waiting period in Chile. The project focuses on helping people understand the information provided by their healthcare institution, keep track of pending requirements, and recognize when they need to act or continue waiting.
 
-This repository documents the current UX design work: the project introduction, Value Proposition Canvas, and three Persona Canvases.
+This repository documents the current UX design work: the project introduction, Value Proposition Canvas, three Persona Canvases, a competitive benchmark, and a proposed Customer Journey Map.
 
 ## Index
 
@@ -16,6 +16,9 @@ This repository documents the current UX design work: the project introduction, 
   - [2.1 Strategy Plane](#21-strategy-plane)
     - [2.1.1 Value Proposition Canvas](#211-value-proposition-canvas)
     - [2.1.2 Persona Canvas](#212-persona-canvas)
+    - [2.1.3 Competitive Benchmark](#213-competitive-benchmark)
+  - [2.2 Scope Plane](#22-scope-plane)
+    - [2.2.1 Customer Journey Map](#221-customer-journey-map)
 
 ## 1. Introduction
 
@@ -110,3 +113,38 @@ Mario represents a patient whose waiting experience is affected by work commitme
 ![Persona Canvas 3: Mario Choquehuanca, a working patient who needs confirmed information to prepare requirements and organize work leave](docs/UX_Person3.png)
 
 Together, the profiles guide Tu Salud toward a clear and accessible experience: patients need to understand their own situation, caregivers need to coordinate support with authorization, and working users need reliable information to plan their next action.
+
+#### 2.1.3 Competitive Benchmark
+
+To identify relevant practices and opportunities for Tu Salud, we conducted a **competitive benchmark** of services related to the project's context. The comparison focuses on how these services present information, support users, and help them complete tasks. It is an exploratory design analysis based on available references, not a usability test or a complete evaluation of each service.
+
+We considered three references:
+
+- **Hospital en tus Manos** — a partial direct competitor: a public hospital service in Antofagasta that offers remote services, but does not cover the surgical waiting-list stage addressed by Tu Salud.
+- **TrackSalud** — an analogous service for managing health documents, appointments, and reminders; it does not provide official institutional case status.
+- **PEPID** — a design reference for professional clinical information and search, rather than a patient waiting-list service.
+
+We organized the findings using a four-action framework:
+
+- **Increase** — make the official case status and latest update visible, explain changes and next steps, and organize information with clear categories and readable labels.
+- **Include** — show hospital-defined requirements by status, offer remote guidance and travel instructions, and provide contextual reminders after case updates.
+- **Reduce** — replace clinical jargon with plain language, avoid duplicate reminders, and use a single sign-in and registration path.
+- **Exclude** — keep clinical records, appointment management, clinical decision support, and unconfirmed surgery dates outside the project's scope.
+
+The benchmark informs design decisions for Tu Salud. Competitor markers in the canvas identify the reference associated with a finding; actions without a marker are proposed for Tu Salud or define its scope.
+
+![Tu Salud competitive benchmark comparing Hospital en tus Manos, TrackSalud, and PEPID through increase, include, reduce, and out-of-scope actions](docs/Benchmark.png)
+
+### 2.2 Scope Plane
+
+The Scope Plane translates the strategy and user research into the experience and features the project proposes to address. The following Customer Journey Map describes a proposed journey for a patient waiting for surgery, from finding reliable information to receiving updates and support. It is a design hypothesis to guide the scope and requires validation with patients, caregivers, and healthcare staff.
+
+#### 2.2.1 Customer Journey Map
+
+After defining the personas and the proposed functionalities, we created a **Customer Journey Map** to describe how a patient may interact with Tu Salud throughout the surgical waiting period. It maps five stages—awareness and discovery, consideration and first contact, decision and access, use and preparation, and ongoing support and follow-up—and records the patient's goals, actions, touchpoints, channels, experience, pains and gains, and improvement opportunities at each stage.
+
+The map highlights the need to help patients find reliable information, understand how the service works, access their case securely, prepare hospital-defined requirements, and stay informed while they wait. It also makes the emotional experience and service channels visible, including hospital staff, phone support, mobile access, and authorized caregiver assistance.
+
+The journey is a **proposed experience, not a validated account of all patients' behavior**. Its assumptions—especially access to case information, hospital-defined requirements, notification practices, and assisted access—must be checked with users and the participating healthcare institution.
+
+![Proposed Tu Salud customer journey map for a patient awaiting surgery, including stages, goals, actions, touchpoints, channels, experience, pains and gains, and opportunities](docs/Customer_Journey.png)
