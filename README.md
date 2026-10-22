@@ -23,6 +23,7 @@ This repository documents the current UX design work: the project introduction, 
     - [2.3.1 Navigation Flow](#231-navigation-flow)
   - [2.4 Skeleton Plane](#24-skeleton-plane)
     - [2.4.1 Low-fidelity Wireframes](#241-low-fidelity-wireframes)
+    - [2.4.2 Interface Evolution](#242-interface-evolution)
 
 ## 1. Introduction
 
@@ -163,14 +164,99 @@ The navigation flow connects access through ClaveÚnica with the main menu and t
 
 ### 2.4 Skeleton Plane
 
-#### 2.4.1 Low-fidelity Wireframes
+The Skeleton Plane defines how information, navigation, and interface elements are arranged to support the proposed tasks. For Tu Salud, we developed mobile wireframes to explore how a patient could access their own surgical process, understand its current stage, and review the requirements communicated by their healthcare institution.
 
-Based on the navigation flow, we created ten low-fidelity mobile wireframes to define the layout of information, navigation, and actions. The three main screens shown below represent **sign-in**, **Mi cirugía**, and **Mis documentos**. Simple shapes and image placeholders keep the focus on content hierarchy. Interface text is in Spanish, and the screens use sample data.
+#### 2.4.1 Low-fidelity wireframes
 
-<p align="center">
-  <img src="docs/wireframes/main-sign-in.png" alt="Inicio de sesión: bienvenida e ingreso con ClaveÚnica" width="250" />
-  <img src="docs/wireframes/main-my-surgery.png" alt="Mi cirugía: procedimiento y registros de la espera quirúrgica" width="250" />
-  <img src="docs/wireframes/main-my-documents.png" alt="Mis documentos: preparación y requisitos pendientes, recibidos y validados" width="250" />
-</p>
+The **low-fidelity wireframes** explore the mobile application's screen structure, information hierarchy, and navigation. Their grayscale presentation emphasizes the placement of content, buttons, status indicators, and instructions for the patient's main tasks. Rectangles with a diagonal X stand in for illustrations and pictorial icons, following the updated reference; navigation controls and status indicators retain their functional symbols.
 
-To see all ten screens, open the [complete wireframes document (PDF)](docs/wireframes.pdf). It includes the simulated ClaveÚnica identification, main menu, detailed surgery status, requirement details, institutional help, contact options, and in-person attention.
+The complete set contains ten mobile views covering access to Tu Salud, the surgical waiting process, preparation requirements, and institutional support. Interface text is in Spanish, and the screens use sample data:
+
+| Use case | Related views | Design focus |
+|---|---|---|
+| **CU-01 - Sign in with ClaveÚnica** | Welcome; simulated external identification | Present the application, represent the external identification step with fictional data, and offer options to continue, cancel, or consult sign-in help. |
+| **CU-02 - Consult my surgical waiting status** | My surgery; detailed surgery status | Summarize the surgical case, identify the current stage, and explain recorded institutional updates and postponements. |
+| **CU-03 - Consult my surgery requirements** | Preparation; requirement details | Distinguish pending, received, and validated requirements, and explain what to provide, how to deliver it, and the reported deadline. |
+| **Consult institutional support** | Institutional help; contact channels; in-person attention | Identify the available contact channels and consult reported location and opening hours before visiting the hospital. |
+
+The **home screen** connects the two consultation paths through **Mi cirugía** and **Mis documentos**. Contextual action buttons, back controls, and help links guide the patient between summaries, details, preparation information, and institutional support.
+
+**Access and home**
+
+![Mobile wireframes showing welcome with ClaveÚnica access, simulated external identification, and home with surgery and document consultation options](docs/wireframes/01-access-and-menu.png)
+
+The access sequence runs from **Bienvenida** to **ClaveÚnica simulada** and **Inicio**. The external identification view represents an academic simulation using fictional data and provides **Continuar** and **Volver** actions; it does not request real credentials. The home view presents the two main consultation options.
+
+**Surgical overview and waiting history**
+
+![Surgery wireframes showing the procedure summary, current waiting stage, and detailed timeline with admission, postponement, institutional review, and information still to be reported](docs/wireframes/02-surgery-status.png)
+
+**Mi cirugía** summarizes the procedure, specialty, reference hospital, and admission date, followed by a waiting-record overview. **Ver Detalles** opens **Estado de mi cirugía**, which expands the record into a timeline of institutional events, including the reason for a registered postponement and the next communicated action. **Ver Pendientes** connects the detailed status with preparation requirements.
+
+**Preparation and requirement instructions**
+
+![Preparation list with pending, received, and validated requirements, alongside a validated prior evaluation with no new delivery or deadline reported](docs/wireframes/03-preparation-and-requirement.png)
+
+**Preparación** lists documents and requirements with their status and latest update. **Detalles** opens a requirement's instructions. The preparation list is read-only; its symbols communicate institutional status. **Detalle del requisito** explains what is needed, where or how to submit it, and the deadline when reported. The validated example confirms that the hospital accepted the requirement, without confirming full clinical preparation or a surgery date. It also indicates that no new delivery is required and that the institution has not reported a deadline.
+
+**Institutional help and contact options**
+
+![Institutional support wireframes showing hospital help, phone, email and in-person contact options, and in-person attention with unavailable address, map and opening hours](docs/wireframes/04-institutional-support.png)
+
+**Ayuda institucional** introduces support for questions about the waiting process and requirements. **¿Cómo quieres contactarnos?** presents phone, email, and in-person channels. **Atención presencial** shows the location and opening hours when reported by the institution; the illustrated state identifies unavailable information, disables the map action, and asks the patient to confirm the details before travelling.
+
+To see all ten screens, open the [complete wireframes document (PDF)](docs/wireframes.pdf). It includes simulated ClaveÚnica identification, the main menu, surgery summaries and detailed status, preparation and requirement details, institutional help, contact options, and in-person attention.
+
+**View the low-fidelity wireframes in Figma**
+
+These wireframes use sample information to document the proposed screen structure and consultation experience.
+
+#### 2.4.2 Interface Evolution
+
+The interface design evolved from **hand-drawn sketches** into **low-fidelity wireframes in Figma**. The sketches explored two core journeys: reviewing the surgical waiting process and consulting the documents and requirements needed for preparation. The digital versions refine the information hierarchy, status labels, and actions connecting each summary with its detail.
+
+**Surgical overview and waiting status**
+
+The initial sketch placed a large surgical illustration beside boxes for the specialty and elapsed waiting time, followed by a horizontal process overview. In the Figma wireframes, the case information is grouped into a compact card containing the procedure, specialty, reference hospital, and admission date. The waiting-record overview identifies the current stage and provides access to the detailed status. The existing surgery export below shows both views together.
+
+<table>
+  <tr>
+    <th>Hand-drawn sketch</th>
+    <th>Evolution</th>
+    <th>Low-fidelity wireframes in Figma</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/wireframes/sketch-surgery-status.jpg" alt="Initial paper sketch of the My surgery summary and the detailed surgical status timeline" width="400">
+    </td>
+    <td align="center">→</td>
+    <td align="center" width="50%">
+      <a href="docs/wireframes/02-surgery-status.png"><img src="docs/wireframes/02-surgery-status.png" alt="Figma low-fidelity surgery summary and detailed waiting timeline with institutional events and next-step actions" width="400"></a>
+    </td>
+  </tr>
+</table>
+
+The vertical timeline proposed in the sketch is retained in **Estado de mi cirugía**. Its digital version adds explicit event names, dates, a postponement reason, and the next communicated action. The summary and detailed history remain separate views, connected through **Ver Detalles**. **Ver Pendientes** leads to preparation requirements, where the patient can open a requirement's detail and consult help.
+
+**Preparation and requirement details**
+
+The preparation sketch introduced a document list with checkbox-style indicators and a separate detail view. The Figma version makes the meaning of these indicators explicit through **Pendiente**, **Recibido**, and **Validado** labels, together with an update date for each item. The list displays institutional status, while **Detalles** provides access to the requirement instructions.
+
+<table>
+  <tr>
+    <th>Hand-drawn sketch</th>
+    <th>Evolution</th>
+    <th>Low-fidelity wireframes in Figma</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/wireframes/sketch-preparation-requirements.jpg" alt="Initial paper sketch of the preparation document list and requirement detail with what is needed, location, and important information" width="400">
+    </td>
+    <td align="center">→</td>
+    <td align="center" width="50%">
+      <img src="docs/wireframes/03-preparation-and-requirement.png" alt="Figma low-fidelity preparation list with explicit document states and the detail of a validated evaluation" width="400">
+    </td>
+  </tr>
+</table>
+
+The detail view develops the sketch's **¿Qué necesito?** and **¿Dónde?** areas into labeled information about the requirement, its delivery channel, and its deadline. The illustrated validated evaluation explains that the hospital accepted the requirement, that no new delivery is needed, and that a deadline has not been reported. Return and help buttons complete the route between the document list and its instructions.
