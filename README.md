@@ -4,7 +4,7 @@
 
 Tu Salud is a mobile application concept that supports adult patients and authorized caregivers during a prolonged surgical waiting period in Chile. The project focuses on helping people understand the information provided by their healthcare institution, keep track of pending requirements, and recognize when they need to act or continue waiting.
 
-This repository documents the current UX design work: the project introduction, Value Proposition Canvas, three Persona Canvases, a competitive benchmark, a proposed Customer Journey Map, and ten low-fidelity mobile wireframes.
+This repository documents the current UX design work: the project introduction, Value Proposition Canvas, three Persona Canvases, a competitive benchmark, a proposed Customer Journey Map, a navigation flow, and ten low-fidelity mobile wireframes.
 
 ## Index
 
@@ -19,8 +19,10 @@ This repository documents the current UX design work: the project introduction, 
     - [2.1.3 Competitive Benchmark](#213-competitive-benchmark)
   - [2.2 Scope Plane](#22-scope-plane)
     - [2.2.1 Customer Journey Map](#221-customer-journey-map)
-  - [2.3 Skeleton Plane](#23-skeleton-plane)
-    - [2.3.1 Low-fidelity Wireframes](#231-low-fidelity-wireframes)
+  - [2.3 Structure Plane](#23-structure-plane)
+    - [2.3.1 Navigation Flow](#231-navigation-flow)
+  - [2.4 Skeleton Plane](#24-skeleton-plane)
+    - [2.4.1 Low-fidelity Wireframes](#241-low-fidelity-wireframes)
 
 ## 1. Introduction
 
@@ -56,7 +58,7 @@ Team roles have yet to be defined.
 
 ## 2. UXD design process
 
-The current documentation covers the **Strategy Plane**, the **Scope Plane**, and the **Skeleton Plane**. The Value Proposition Canvas, Persona Canvases, and competitive benchmark establish the initial design priorities. The proposed Customer Journey Map describes the experience across the waiting period, and the low-fidelity wireframes translate these priorities into screen layouts and actions.
+The current documentation covers the **Strategy Plane**, the **Scope Plane**, the **Structure Plane**, and the **Skeleton Plane**. The Value Proposition Canvas, Persona Canvases, and competitive benchmark establish the initial design priorities. The proposed Customer Journey Map describes the experience across the waiting period, the navigation flow connects the main consultation routes, and the low-fidelity wireframes define screen layouts and actions.
 
 ### 2.1 Strategy Plane
 
@@ -151,34 +153,24 @@ The journey is a **proposed experience, not a validated account of all patients'
 
 ![Proposed Tu Salud customer journey map for a patient awaiting surgery, including stages, goals, actions, touchpoints, channels, experience, pains and gains, and opportunities](docs/Customer_Journey.png)
 
-### 2.3 Skeleton Plane
+### 2.3 Structure Plane
 
-The Skeleton Plane defines how information, navigation, and actions are arranged within the interface. For Tu Salud, the initial design prioritizes access to the patient's surgical waiting status, preparation requirements, and institutional support.
+#### 2.3.1 Navigation Flow
 
-#### 2.3.1 Low-fidelity Wireframes
+The navigation flow connects access through ClaveÚnica with the main menu and the two main consultation routes: **Mi cirugía** and **Mis documentos**. It also shows sign-in help, alternative access outcomes, and the path from requirement details to institutional support and contact options.
 
-The ten mobile wireframes are presented in four groups below. They use simple shapes, image placeholders, and a reduced color palette to explore content hierarchy and screen layout. Interface text is in Spanish, matching the intended users, while the project documentation is in English. The screens contain sample data, and the ClaveÚnica view represents a simulated external identification step.
+![Tu Salud navigation flow: welcome, external ClaveÚnica identification, main menu, surgery status, document requirements, and institutional help and contact options](docs/Navigation_Flow.png)
 
-**Access and main menu — 3 screens**
+### 2.4 Skeleton Plane
 
-The welcome screen introduces sign-in with ClaveÚnica. The external identification screen represents the provider's response, followed by a main menu with access to **Mi cirugía** and **Mis documentos**.
+#### 2.4.1 Low-fidelity Wireframes
 
-![Three Tu Salud low-fidelity screens: welcome with ClaveÚnica sign-in, simulated external identification, and main menu with surgery and document options](docs/wireframes/01-access-and-menu.png)
+Based on the navigation flow, we created ten low-fidelity mobile wireframes to define the layout of information, navigation, and actions. The three main screens shown below represent **sign-in**, **Mi cirugía**, and **Mis documentos**. Simple shapes and image placeholders keep the focus on content hierarchy. Interface text is in Spanish, and the screens use sample data.
 
-**Surgery overview and detailed status — 2 screens**
+<p align="center">
+  <img src="docs/wireframes/main-sign-in.png" alt="Inicio de sesión: bienvenida e ingreso con ClaveÚnica" width="250" />
+  <img src="docs/wireframes/main-my-surgery.png" alt="Mi cirugía: procedimiento y registros de la espera quirúrgica" width="250" />
+  <img src="docs/wireframes/main-my-documents.png" alt="Mis documentos: preparación y requisitos pendientes, recibidos y validados" width="250" />
+</p>
 
-**Mi cirugía** summarizes the procedure, healthcare institution, and recorded waiting stages. **Estado de mi cirugía** expands these records into a timeline with dates and explanations, including a recorded postponement and the latest institutional review.
-
-![Two Tu Salud low-fidelity screens: surgery overview with waiting-stage records and detailed status with a dated institutional timeline](docs/wireframes/02-surgery-status.png)
-
-**Preparation and requirement details — 2 screens**
-
-**Preparación** organizes the requested documents by status: pending, received, and validated. Selecting a requirement opens its details; the example shows a validated requirement, its meaning, delivery guidance, and any deadline information supplied by the institution. The checklist represents information for consultation.
-
-![Two Tu Salud low-fidelity screens: preparation checklist with pending, received, and validated documents, and the detail of a validated requirement](docs/wireframes/03-preparation-and-requirement.png)
-
-**Institutional help and contact options — 3 screens**
-
-**Ayuda institucional** introduces support for questions about the waiting process and requirements. **¿Cómo quieres contactarnos?** groups the proposed phone, email, and in-person channels. **Atención presencial** presents the institution's address, opening hours, and map availability, indicating when information has not been provided.
-
-![Three Tu Salud low-fidelity screens: institutional help, phone email and in-person contact options, and in-person attention with address hours and map availability](docs/wireframes/04-institutional-support.png)
+To see all ten screens, open the [complete wireframes document (PDF)](docs/wireframes.pdf). It includes the simulated ClaveÚnica identification, main menu, detailed surgery status, requirement details, institutional help, contact options, and in-person attention.
