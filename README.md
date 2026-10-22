@@ -4,7 +4,7 @@
 
 Tu Salud is a mobile application concept that supports adult patients and authorized caregivers during a prolonged surgical waiting period in Chile. The project focuses on helping people understand the information provided by their healthcare institution, keep track of pending requirements, and recognize when they need to act or continue waiting.
 
-This repository documents the current UX design work: the project introduction, Value Proposition Canvas, three Persona Canvases, a competitive benchmark, and a proposed Customer Journey Map.
+This repository documents the current UX design work: the project introduction, Value Proposition Canvas, three Persona Canvases, a competitive benchmark, a proposed Customer Journey Map, and ten low-fidelity mobile wireframes.
 
 ## Index
 
@@ -19,6 +19,8 @@ This repository documents the current UX design work: the project introduction, 
     - [2.1.3 Competitive Benchmark](#213-competitive-benchmark)
   - [2.2 Scope Plane](#22-scope-plane)
     - [2.2.1 Customer Journey Map](#221-customer-journey-map)
+  - [2.3 Skeleton Plane](#23-skeleton-plane)
+    - [2.3.1 Low-fidelity Wireframes](#231-low-fidelity-wireframes)
 
 ## 1. Introduction
 
@@ -54,7 +56,7 @@ Team roles have yet to be defined.
 
 ## 2. UXD design process
 
-The current documentation focuses on the **Strategy Plane**, where the team connects the intended value of Tu Salud with the needs, difficulties, and contexts of its users. The Value Proposition Canvas and Persona Canvases provide the initial foundation for these design decisions.
+The current documentation covers the **Strategy Plane**, the **Scope Plane**, and the **Skeleton Plane**. The Value Proposition Canvas, Persona Canvases, and competitive benchmark establish the initial design priorities. The proposed Customer Journey Map describes the experience across the waiting period, and the low-fidelity wireframes translate these priorities into screen layouts and actions.
 
 ### 2.1 Strategy Plane
 
@@ -148,3 +150,35 @@ The map highlights the need to help patients find reliable information, understa
 The journey is a **proposed experience, not a validated account of all patients' behavior**. Its assumptions—especially access to case information, hospital-defined requirements, notification practices, and assisted access—must be checked with users and the participating healthcare institution.
 
 ![Proposed Tu Salud customer journey map for a patient awaiting surgery, including stages, goals, actions, touchpoints, channels, experience, pains and gains, and opportunities](docs/Customer_Journey.png)
+
+### 2.3 Skeleton Plane
+
+The Skeleton Plane defines how information, navigation, and actions are arranged within the interface. For Tu Salud, the initial design prioritizes access to the patient's surgical waiting status, preparation requirements, and institutional support.
+
+#### 2.3.1 Low-fidelity Wireframes
+
+The ten mobile wireframes are presented in four groups below. They use simple shapes, image placeholders, and a reduced color palette to explore content hierarchy and screen layout. Interface text is in Spanish, matching the intended users, while the project documentation is in English. The screens contain sample data, and the ClaveÚnica view represents a simulated external identification step.
+
+**Access and main menu — 3 screens**
+
+The welcome screen introduces sign-in with ClaveÚnica. The external identification screen represents the provider's response, followed by a main menu with access to **Mi cirugía** and **Mis documentos**.
+
+![Three Tu Salud low-fidelity screens: welcome with ClaveÚnica sign-in, simulated external identification, and main menu with surgery and document options](docs/wireframes/01-access-and-menu.png)
+
+**Surgery overview and detailed status — 2 screens**
+
+**Mi cirugía** summarizes the procedure, healthcare institution, and recorded waiting stages. **Estado de mi cirugía** expands these records into a timeline with dates and explanations, including a recorded postponement and the latest institutional review.
+
+![Two Tu Salud low-fidelity screens: surgery overview with waiting-stage records and detailed status with a dated institutional timeline](docs/wireframes/02-surgery-status.png)
+
+**Preparation and requirement details — 2 screens**
+
+**Preparación** organizes the requested documents by status: pending, received, and validated. Selecting a requirement opens its details; the example shows a validated requirement, its meaning, delivery guidance, and any deadline information supplied by the institution. The checklist represents information for consultation.
+
+![Two Tu Salud low-fidelity screens: preparation checklist with pending, received, and validated documents, and the detail of a validated requirement](docs/wireframes/03-preparation-and-requirement.png)
+
+**Institutional help and contact options — 3 screens**
+
+**Ayuda institucional** introduces support for questions about the waiting process and requirements. **¿Cómo quieres contactarnos?** groups the proposed phone, email, and in-person channels. **Atención presencial** presents the institution's address, opening hours, and map availability, indicating when information has not been provided.
+
+![Three Tu Salud low-fidelity screens: institutional help, phone email and in-person contact options, and in-person attention with address hours and map availability](docs/wireframes/04-institutional-support.png)
