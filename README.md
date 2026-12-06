@@ -4,7 +4,7 @@
 
 Tu Salud is a mobile application concept that supports adult patients and authorized caregivers during a prolonged surgical waiting period in Chile. The project focuses on helping people understand the information provided by their healthcare institution, keep track of pending requirements, and recognize when they need to act or continue waiting.
 
-This repository documents the current UX design work: the project introduction, Value Proposition Canvas, three Persona Canvases, a competitive benchmark, a proposed Customer Journey Map, a navigation flow, and ten low-fidelity mobile wireframes.
+This repository documents the project introduction, Value Proposition Canvas, three Persona Canvases, a competitive benchmark, a proposed Customer Journey Map, a navigation flow, ten low-fidelity mobile wireframes, and the evolution of the main interfaces.
 
 ## Index
 
@@ -23,6 +23,7 @@ This repository documents the current UX design work: the project introduction, 
     - [2.3.1 Navigation Flow](#231-navigation-flow)
   - [2.4 Skeleton Plane](#24-skeleton-plane)
     - [2.4.1 Low-fidelity Wireframes](#241-low-fidelity-wireframes)
+    - [2.4.2 Interface Evolution](#242-interface-evolution)
 
 ## 1. Introduction
 
@@ -174,3 +175,12 @@ Based on the navigation flow, we created ten low-fidelity mobile wireframes to d
 </p>
 
 To see all ten screens, open the [complete wireframes document (PDF)](docs/wireframes.pdf). It includes the simulated ClaveÚnica identification, main menu, detailed surgery status, requirement details, institutional help, contact options, and in-person attention.
+
+#### 2.4.2 Interface Evolution
+
+The classroom sketches explored how patients could understand their current surgical waiting stage and check what they needed to prepare. The digital low-fi wireframes turned each sketch into a pair of linked screens. The high-fidelity prototype brings the hospital-reported status and the next action into the same consultation flow.
+
+- **Surgical waiting status (CU-02).** The paper sketch paired a progress overview with a detailed timeline. The low-fi kept those views separate and linked the timeline to pending requirements. In HD, **Mi espera quirúrgica** shows the reported stage, the latest update, and the next action together. **Cambios** keeps the dated events available for patients who want to understand what changed.
+- **Preparation and requirements (CU-03).** The paper sketch linked the checklist to instructions for a single item. The low-fi made the **Pendiente**, **Recibido**, and **Validado** states explicit. In HD, opening the pending **Documento de derivación** shows what to bring and where to submit it in the demo case. The labels help patients tell which items still require action.
+
+See the [interface evolution appendix (PDF)](docs/interface-evolution.pdf) for the digitized sketches, low-fi wireframes, and HD screens side by side. The [final high-fidelity prototype](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=2-43) shows the consultation flow.
