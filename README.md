@@ -26,6 +26,7 @@ This repository documents the project introduction, Value Proposition Canvas, th
     - [2.4.2 Interface Evolution](#242-interface-evolution)
   - [2.5 Surface Plane](#25-surface-plane)
     - [2.5.1 High-fidelity Interfaces](#251-high-fidelity-interfaces)
+- [3. AI Usage Log](#3-ai-usage-log)
 
 ## 1. Introduction
 
@@ -53,11 +54,11 @@ The proposal also considers caregivers who assist a patient with their authoriza
 
 ### 1.3 Team and roles
 
-- Joaquin Arriagada
-- Jonathan Chavez
-- Lucas Colomera
-
-Team roles have yet to be defined.
+| Team member | Role | Responsibilities |
+|---|---|---|
+| Joaquin Arriagada | Project Lead | Coordinates visits and presentations and oversees project planning and team coordination. |
+| Jonathan Chavez | Analyst | Leads interviews, records findings, and translates them into user needs. |
+| Lucas Colomera | Designer | Produces the formal design deliverables and maintains the team's AI Usage Log. |
 
 ## 2. UXD design process
 
@@ -217,3 +218,9 @@ The high-fidelity prototype covers the mobile experience. The [interface evoluti
   <a href="docs/surface/screenshots/CU03-Movil-Requisitos.jpg"><img src="docs/surface/screenshots/CU03-Movil-Requisitos.jpg" alt="Surgery requirements list showing pending, received, and validated items" width="240" /></a>
   <a href="docs/surface/screenshots/CU03-Movil-Detalle-Pendiente.jpg"><img src="docs/surface/screenshots/CU03-Movil-Detalle-Pendiente.jpg" alt="Pending referral document with submission instructions" width="240" /></a>
 </p>
+
+## 3. AI Usage Log
+
+The Milestone 1 log records how the team used ChatGPT/Codex. It includes the prompts, the team's HD design decisions and their rationale, and links to the screens that illustrate them.
+
+[Read the Milestone 1 AI Usage Log](docs/AI_USAGE_LOG.md)
