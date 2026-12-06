@@ -19,6 +19,7 @@ This repository documents the project introduction, Value Proposition Canvas, th
     - [2.1.3 Competitive Benchmark](#213-competitive-benchmark)
   - [2.2 Scope Plane](#22-scope-plane)
     - [2.2.1 Customer Journey Map](#221-customer-journey-map)
+    - [2.2.2 Milestone 1 user flows](#222-milestone-1-user-flows)
   - [2.3 Structure Plane](#23-structure-plane)
     - [2.3.1 Navigation Flow](#231-navigation-flow)
   - [2.4 Skeleton Plane](#24-skeleton-plane)
@@ -157,13 +158,32 @@ The journey is a **proposed experience, not a validated account of all patients'
 
 ![Proposed Tu Salud customer journey map for a patient awaiting surgery, including stages, goals, actions, touchpoints, channels, experience, pains and gains, and opportunities](docs/Customer_Journey.png)
 
+#### 2.2.2 Milestone 1 user flows
+
+The high-fidelity mobile prototype covers one primary flow and two secondary flows. Simulated ClaveÚnica sign-in (CU-01) is the shared entry point. After a successful sign-in, the patient lands directly on **Mi espera quirúrgica**.
+
+| Flow | Screen sequence | Patient goal |
+|---|---|---|
+| **Primary — Check surgical waiting status (CU-02)** | **Bienvenida** → **Identificación externa** → **Mi espera quirúrgica**. The optional **Cambios** action opens **Cambios registrados**. | Understand the current stage and last update, check whether to act or keep waiting, and review the history if needed. |
+| **Secondary — Review surgical requirements (CU-03)** | **Mi espera quirúrgica** → **Requisitos** or **Ver requisitos** → **Requisitos de mi cirugía** → select a requirement to see its detail. | Identify which items are pending, under review, or validated, and read the institution’s instructions for each item. |
+| **Secondary — Find institutional help** | **Mi espera quirúrgica** → **Ayuda** → **Ayuda de la institución** or **Contacto no disponible**, depending on whether the institution has provided a channel. | Find the available contact channel or understand that the institution has yet to provide one. |
+
+The prototype includes alternate states within these flows, such as canceled sign-in, an expired session, a lost connection, and unavailable requirement information.
+
+| Out of scope for Milestone 1 | Reason |
+|---|---|
+| Real authentication and delegated caregiver access | The prototype uses a demo identity. Both features require identity integration and rules for granting access to patient information. |
+| Booking, rescheduling, and estimated surgery dates | The healthcare institution manages scheduling. The prototype presents information the institution has confirmed. |
+| Uploading documents or changing requirement statuses | Document submission follows the institution’s instructions. The institution reviews and validates requirements. |
+| Automated reminders and in-app messaging | The prototype supports checking recorded updates and finding the institution’s contact channel. Reminders and messaging require separate delivery and support processes. |
+
 ### 2.3 Structure Plane
 
 #### 2.3.1 Navigation Flow
 
-The navigation flow connects access through ClaveÚnica with the main menu and the two main consultation routes: **Mi cirugía** and **Mis documentos**. It also shows sign-in help, alternative access outcomes, and the path from requirement details to institutional support and contact options.
+The [Milestone 1 user flows](#222-milestone-1-user-flows) describe the current HD navigation using **Estado**, **Requisitos**, and **Ayuda**. The diagram below shows the earlier low-fidelity navigation, which used a main menu with **Mi cirugía** and **Mis documentos**.
 
-![Tu Salud navigation flow: welcome, external ClaveÚnica identification, main menu, surgery status, document requirements, and institutional help and contact options](docs/Navigation_Flow.png)
+![Earlier low-fidelity navigation flow showing the main menu after ClaveÚnica sign-in](docs/Navigation_Flow.png)
 
 ### 2.4 Skeleton Plane
 
