@@ -4,7 +4,7 @@
 
 Tu Salud is a mobile application concept that supports adult patients and authorized caregivers during a prolonged surgical waiting period in Chile. The project focuses on helping people understand the information provided by their healthcare institution, keep track of pending requirements, and recognize when they need to act or continue waiting.
 
-This repository documents the project introduction, Value Proposition Canvas, three Persona Canvases, a competitive benchmark, a proposed Customer Journey Map, a navigation flow, ten low-fidelity mobile wireframes, and the evolution of the main interfaces.
+This repository documents the project introduction, Value Proposition Canvas, three Persona Canvases, a competitive benchmark, a proposed Customer Journey Map, a navigation flow, ten low-fidelity mobile wireframes, the evolution of the main interfaces, and the high-fidelity interfaces.
 
 ## Index
 
@@ -24,6 +24,8 @@ This repository documents the project introduction, Value Proposition Canvas, th
   - [2.4 Skeleton Plane](#24-skeleton-plane)
     - [2.4.1 Low-fidelity Wireframes](#241-low-fidelity-wireframes)
     - [2.4.2 Interface Evolution](#242-interface-evolution)
+  - [2.5 Surface Plane](#25-surface-plane)
+    - [2.5.1 High-fidelity Interfaces](#251-high-fidelity-interfaces)
 
 ## 1. Introduction
 
@@ -59,7 +61,7 @@ Team roles have yet to be defined.
 
 ## 2. UXD design process
 
-The current documentation covers the **Strategy Plane**, the **Scope Plane**, the **Structure Plane**, and the **Skeleton Plane**. The Value Proposition Canvas, Persona Canvases, and competitive benchmark establish the initial design priorities. The proposed Customer Journey Map describes the experience across the waiting period, the navigation flow connects the main consultation routes, and the low-fidelity wireframes define screen layouts and actions.
+The current documentation covers the **Strategy Plane**, the **Scope Plane**, the **Structure Plane**, the **Skeleton Plane**, and the **Surface Plane**. The Value Proposition Canvas, Persona Canvases, and competitive benchmark establish the initial design priorities. The proposed Customer Journey Map describes the experience across the waiting period, the navigation flow connects the main consultation routes, and the low-fidelity wireframes define screen layouts and actions. The Surface Plane contains the high-fidelity screens and Figma links.
 
 ### 2.1 Strategy Plane
 
@@ -184,3 +186,34 @@ The classroom sketches explored how patients could understand their current surg
 - **Preparation and requirements (CU-03).** The paper sketch linked the checklist to instructions for a single item. The low-fi made the **Pendiente**, **Recibido**, and **Validado** states explicit. In HD, opening the pending **Documento de derivación** shows what to bring and where to submit it in the demo case. The labels help patients tell which items still require action.
 
 See the [interface evolution appendix (PDF)](docs/interface-evolution.pdf) for the digitized sketches, low-fi wireframes, and HD screens side by side. The [final high-fidelity prototype](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=2-43) shows the consultation flow.
+
+### 2.5 Surface Plane
+
+#### 2.5.1 High-fidelity Interfaces
+
+The high-fidelity prototype covers the mobile experience. The [interface evolution appendix](docs/interface-evolution.pdf) shows the progression from paper sketches and low-fidelity wireframes to these screens.
+
+- [Figma design file](https://www.figma.com/design/TsHsKfWw82yhAjKT8TtK6a/Tu-Salud-%E2%80%94-Prototipo-de-consulta-de-espera-quir%C3%BArgica?node-id=0-1&t=GE7OnFZVc22Wl8gv-1)
+- [Interactive Figma prototype](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=2-43)
+- [High-fidelity interface annex (PDF)](docs/surface/hi-fi-interfaces.pdf) — 32 mobile interfaces and states across eight pages. The captures show each screen's initial viewport.
+
+**CU-01 · Access and session**
+
+<p align="center">
+  <a href="docs/surface/screenshots/CU01-Movil-Bienvenida.jpg"><img src="docs/surface/screenshots/CU01-Movil-Bienvenida.jpg" alt="Welcome screen with ClaveÚnica sign-in and account help" width="240" /></a>
+  <a href="docs/surface/screenshots/CU01-Movil-ClaveUnica-Simulada.jpg"><img src="docs/surface/screenshots/CU01-Movil-ClaveUnica-Simulada.jpg" alt="Simulated ClaveÚnica sign-in with a demo patient" width="240" /></a>
+</p>
+
+**CU-02 · Surgical waiting status**
+
+<p align="center">
+  <a href="docs/surface/screenshots/CU02-Movil-Estado.jpg"><img src="docs/surface/screenshots/CU02-Movil-Estado.jpg" alt="Hospital-reported surgical waiting stage, update date, and next action" width="240" /></a>
+  <a href="docs/surface/screenshots/CU02-Movil-Cambios.jpg"><img src="docs/surface/screenshots/CU02-Movil-Cambios.jpg" alt="Dated history of recorded changes to the surgical wait" width="240" /></a>
+</p>
+
+**CU-03 · Surgery requirements**
+
+<p align="center">
+  <a href="docs/surface/screenshots/CU03-Movil-Requisitos.jpg"><img src="docs/surface/screenshots/CU03-Movil-Requisitos.jpg" alt="Surgery requirements list showing pending, received, and validated items" width="240" /></a>
+  <a href="docs/surface/screenshots/CU03-Movil-Detalle-Pendiente.jpg"><img src="docs/surface/screenshots/CU03-Movil-Detalle-Pendiente.jpg" alt="Pending referral document with submission instructions" width="240" /></a>
+</p>
