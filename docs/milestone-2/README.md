@@ -1,14 +1,14 @@
 # Tu Salud | Milestone 2
 
-**ICC612 — User Experience Design, 2026/2.** This review draft uses the published Milestone 1 mobile design as its baseline. The team approved the *Explícame mi espera* feature. The prototype states and HAI evidence are under development.
+**ICC612 — User Experience Design, 2026/2.** This review draft uses the published Milestone 1 mobile design as its baseline. The team approved the *Explícame mi espera* feature. The repository links to the navigable Figma prototype and the first HAI inspection. Both are ready for team review.
 
 ## 1. Milestone 2 deliverables
 
 | Requirement | Published baseline or work in progress | Evidence to finish the deliverable |
 |---|---|---|
 | Corrected Milestone 1 | The team provided the evaluation feedback and confirmed that it had not yet applied any of the listed corrections. Nine revised mobile screens are available in a Figma review section, with links to their Milestone 1 originals. See Section 1.1. | Integrate and verify the accepted revisions in the Milestone 2 walkthrough. Update the relevant screenshots and PDF in the repository for the submission. |
-| One AI feature | The team approved *Explícame mi espera* in the primary status flow. The scope, inputs and outputs are defined in Section 2. | Navigable prototype and supporting design evidence. |
-| HAI self-audit | Scope and 18 inspection entries drafted below. | Inspect the initial prototype with the four-level scale, cite a screen and element for each judgment, prioritize by error cost, revise and re-audit. |
+| One AI feature | The team approved *Explícame mi espera* in the primary status flow. The scope, inputs and outputs are defined in Section 2. | The navigable prototype and initial design evidence are linked in Section 2. On-device review is pending. |
+| HAI self-audit | An initial HAI inspection covers the 18 guidelines with screen-level evidence. | Prioritize the unresolved findings with the team, refine the screens, and document the re-audit. |
 | Error and uncertainty | Four candidate AI errors and their screen responses are drafted below. | Confirm the error costs and demonstrate at least three corresponding screen states. |
 | Autonomy contract | Draft action classification below. | Confirm what the AI may do, apply it in the interface and show how the user keeps control. |
 | Classical heuristic and accessibility evaluations | The complete Milestone 1 interface set provides the inspection baseline. | Incorporate workshop evidence and inspect the complete current product, including the AI addition. Document findings and fixes with evidence. |
@@ -44,15 +44,23 @@
 
 **Inputs and behavior.** Use the current authorized case's official administrative fields and relevant update text. Render the institutional source and update date from the record. If necessary fields are absent, contradictory or superseded, show the appropriate fallback and preserve access to the official status and institutional help. Treat a pending item, a received item and a validated item as distinct states. If the institution explicitly says to keep waiting, preserve that instruction. If the institution has supplied no next step, state that it has supplied none. A date or procedural instruction can appear only when it is explicitly supported by the same case record.
 
-### Proposed prototype states
+### Prototype states
 
 | Screen | Trigger and visible evidence to design |
 |---|---|
-| S1 · *Mi espera quirúrgica* | Keep the official summary and *Ver requisitos*. Add the secondary *Explícame mi espera* button next to *Qué debes hacer ahora*. Before invocation, show *La IA explica lo que informó tu institución y puede equivocarse*. |
-| S2 · *Explicación con IA* | Show the explanation, *Fuente: Centro Hospitalario Demo*, the official update date and *Ver información oficial*. Include *Cerrar*. For the pending referral example, the summary can repeat the requirement and the existing official instructions to hand in a copy in person at *Admisión · ventanilla 1*. |
-| S3 · *Información insuficiente* | For a missing or contradictory institutional instruction, state what cannot be clarified, for example *La institución aún no informa el próximo paso*. Offer *Ver estado oficial* and *Ayuda de la institución* when a contact path is available. |
-| S4 · *La información se actualizó* | If a newer update arrives during the explanation, label the displayed explanation with its original update date and offer *Revisar estado actualizado*. Generate another explanation only after the patient requests it based on the newer record. |
+| S1 · *Mi espera quirúrgica* | Keep the official summary and *Ver requisitos*. The secondary *Explícame mi espera* button sits after *Ver requisitos*. The visible note says *La IA explica lo que informó tu institución. Puede equivocarse*. |
+| S2 · *Explicación con IA* | The explanation includes *Fuente: Centro Hospitalario Demo*, the institution’s update date, *Ver requisito oficial* and *Volver al estado oficial*. For the pending referral example, the summary can repeat the requirement and the existing official instructions to hand in a copy in person at *Admisión · ventanilla 1*. |
+| S3 · *Información insuficiente* | For a missing or contradictory institutional instruction, state what cannot be clarified, for example *La institución aún no informa el próximo paso*. The missing-data scenario offers *Ver estado oficial* and *Ayuda de la institución*. A separate conflicting-data screen is pending. |
+| S4 · *La información se actualizó* | The simulation shows the date of the earlier explanation and the date of the new institutional record, then offers *Revisar estado actualizado*. The user requests a new explanation from the updated status. |
 | S5 · *La explicación no está disponible* | If generation fails, offer *Ver estado oficial* and *Reintentar*. Keep the user on the same case so they can continue without repeating sign-in or reopening it, provided the session is still valid. |
+
+### Interactive mobile prototype
+
+- [Main Milestone 2 flow](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=205-2041) — simulated ClaveÚnica sign-in → *Mi espera quirúrgica* → *Explícame mi espera* → official requirement.
+- [Missing next step](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=205-2225) · [Case updated](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=205-2236) · [Explanation unavailable](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=205-2247) — direct simulation starts for controlled inspection.
+- [Editable Figma screens](https://www.figma.com/design/TsHsKfWw82yhAjKT8TtK6a?node-id=205-2040) · [HAI baseline self-audit](hai-self-audit.md) · [AI Usage Log for Milestone 2](ai-usage-log.md).
+
+The prototype uses scripted outputs and fictional case data. The primary route includes the revised mobile pending requirement. The start screen links to the revised sign-in help, and canceling sign-in links to the revised canceled state. Remaining HD corrections can be inspected in the review section linked above. The seeded main case and the fictional update are prototype scenarios. Verification on a physical device and any participant sessions remain pending.
 
 ## 3. Candidate error and uncertainty matrix
 
@@ -74,11 +82,11 @@ Costs are design estimates for prioritization. Evidence of actual user impact wi
 | Asks permission | Generate or refresh an explanation when the user chooses *Explícame mi espera*. Any future feedback sharing would require an explicit action and a clear description of its effect. |
 | Never does | Confirm or predict dates, update official records, mark a requirement validated, submit documents, contact the hospital, or give medical advice. Errors in those actions could affect preparation, travel or care, while the patient has limited control over reversing the outcome. |
 
-## 4. HAI self-audit worksheet
+## 4. HAI inspection criteria
 
 Judgments follow an adaptation of the procedure in Amershi et al. (2019), which rated each example on a 5-point semantic differential. We use a categorical judgment per guideline (Meets, Partial, Does not meet, Not applicable), oriented to design decisions. Every Partial specifies what is met and what is not, and every Not applicable explains why the guideline is irrelevant to the audited feature.
 
-**Scope.** The optional explanation of the current surgical waiting status and next action, including its entry point, result, official source or requirement links, uncertainty, stale information and generation failure. The table records inspection targets on the proposed S1–S5 states. Record the first judgment against an observable version and re-audit the affected guidance once the corrections are visible.
+**Scope.** The optional explanation of the current surgical waiting status and next action, including its entry point, result, official source or requirement links, uncertainty, stale information and generation failure. The table records inspection targets for S1–S5. The [HAI baseline self-audit](hai-self-audit.md) links initial judgments to the current prototype. Re-audit the affected guidelines following design revisions.
 
 **Dependency on the HD corrections.** The review versions of UI12, UI14 and UI15 provide candidate reference patterns for return paths and missing information. Verify their equivalents in the AI flow before judging G8, G9 and G10. Preserve the distinction between an instruction to wait and an institution that has yet to report an instruction.
 
@@ -113,7 +121,7 @@ Ask participants to identify the current stage and whether there is a confirmed 
 
 ## 6. Team decisions to confirm
 
-- The Figma prototype entry point and the evidence to retain for the team review.
+- The prototype findings to prioritize for redesign and the evidence to retain for the re-audit.
 - Any comments that explain the individual *Regular* ratings for the Canvas, personas or benchmark, and the location of workshop reports on Nielsen heuristics and accessibility.
 - Which states the team will demonstrate and which evidence is suitable for a before/after HAI comparison.
 
