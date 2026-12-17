@@ -28,6 +28,7 @@ This repository documents the project introduction, Value Proposition Canvas, th
   - [2.5 Surface Plane](#25-surface-plane)
     - [2.5.1 High-fidelity Interfaces](#251-high-fidelity-interfaces)
 - [3. AI Usage Log](#3-ai-usage-log)
+- [4. Milestone 2](#4-milestone-2)
 
 ## 1. Introduction
 
@@ -244,3 +245,7 @@ The high-fidelity prototype covers the mobile experience. The [interface evoluti
 The Milestone 1 log records how the team used ChatGPT/Codex. It includes the prompts, the team's HD design decisions and their rationale, and links to the screens that illustrate them.
 
 [Read the Milestone 1 AI Usage Log](docs/AI_USAGE_LOG.md)
+
+## 4. Milestone 2
+
+The team approved *Explícame mi espera*, an optional AI explanation of the institution-reported status and next step. The [Milestone 2 working documentation](docs/milestone-2/README.md) records the feedback, revised mobile screens, AI design, HAI self-audit worksheet, and evaluation plan.
