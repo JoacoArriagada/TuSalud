@@ -130,7 +130,7 @@ Ask participants to identify the current stage and whether there is a confirmed 
 ## Project sources
 
 - [Tu Salud README at the reviewed GitLab commit](https://gitlab.com/proyectos-dci/2026-2/icc612-ux-design/-/blob/dc1c4ff4/README.md)
-- [Milestone 1 AI Usage Log](https://gitlab.com/proyectos-dci/2026-2/icc612-ux-design/-/blob/main/docs/AI_USAGE_LOG.md)
+- [Milestone 1 AI Usage Log](../AI_USAGE_LOG.md)
 - [Customer Journey Map](https://gitlab.com/proyectos-dci/2026-2/icc612-ux-design/-/blob/main/docs/Customer_Journey.png)
 - [Milestone 1 mobile status screen](https://gitlab.com/proyectos-dci/2026-2/icc612-ux-design/-/blob/main/docs/surface/screenshots/CU02-Movil-Estado.jpg)
 - ICC612 project rubric, pp. 4–5, and HAI self-audit guide, pp. 2–5 and 8–9.

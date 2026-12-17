@@ -2,9 +2,9 @@
 
 ## 1. Tools and assisted artifacts
 
-The team drew the original sketches on paper. The [interface evolution appendix](interface-evolution.pdf) shows the classroom sketches, digital wireframes, and HD screens. The team used **ChatGPT/Codex** to build and refine the **mobile high-fidelity (HD) prototype**.
+Before the mobile high-fidelity (HD) stage, the project had the team’s original paper sketches, digital low-fidelity wireframes, and a requirements document. The [interface evolution appendix](interface-evolution.pdf) shows the progression from paper to low-fidelity wireframes and HD screens. The AI-assisted transfer of the paper sketches to digital wireframes is recorded in Section 2.
 
-The HD brief used the team's requirements document as its source and asked the assistant to build editable screens and connect the simulated flows in Figma. During its review, the team requested visual cues and shorter messages to address information overload.
+For the HD stage, the team used **ChatGPT/Codex** in Figma. The brief asked for editable screens and connections between the simulated flows, based on the project requirements. During review, the team requested shorter messages and more visual cues to reduce information overload. Sections 3 and 4 show the resulting changes, including illustrations and navigation icons paired with text. The record identifies the HD brief and the subsequent changes. Authorship of the first editable HD version is still to be confirmed.
 
 ## 2. Instructions used
 
