@@ -1,13 +1,13 @@
 # Tu Salud | Milestone 2
 
-**ICC612 — User Experience Design, 2026/2.** This review draft uses the published Milestone 1 mobile design as its baseline. The team approved the *Explícame mi espera* feature. The repository links to the navigable Figma prototype and the first HAI inspection. Both are ready for team review.
+**ICC612 — User Experience Design, 2026/2.** This review draft uses the published Milestone 1 mobile design as its baseline. *Explícame mi espera* is the selected feature for Milestone 2. The repository links to the navigable Figma prototype and the first HAI inspection. Both are ready for team review.
 
 ## 1. Milestone 2 deliverables
 
 | Requirement | Published baseline or work in progress | Evidence to finish the deliverable |
 |---|---|---|
 | Corrected Milestone 1 | The team provided the evaluation feedback and confirmed that it had not yet applied any of the listed corrections. Nine revised mobile screens are available in a Figma review section, with links to their Milestone 1 originals. See Section 1.1. | Integrate and verify the accepted revisions in the Milestone 2 walkthrough. Update the relevant screenshots and PDF in the repository for the submission. |
-| One AI feature | The team approved *Explícame mi espera* in the primary status flow. The scope, inputs and outputs are defined in Section 2. | The navigable prototype and initial design evidence are linked in Section 2. On-device review is pending. |
+| One AI feature | *Explícame mi espera* is the selected feature in the primary status flow. The scope, inputs and outputs are defined in Section 2. | The navigable prototype and initial design evidence are linked in Section 2. On-device review is pending. |
 | HAI self-audit | An initial HAI inspection covers the 18 guidelines with screen-level evidence. | Prioritize the unresolved findings with the team, refine the screens, and document the re-audit. |
 | Error and uncertainty | Four candidate AI errors and their screen responses are drafted below. | Confirm the error costs and demonstrate at least three corresponding screen states. |
 | Autonomy contract | Draft action classification below. | Confirm what the AI may do, apply it in the interface and show how the user keeps control. |
@@ -70,8 +70,8 @@ Costs are design estimates for prioritization. Evidence of actual user impact wi
 |---|---|---|---|
 | E1 · Unsupported scheduling claim | High. A fabricated date or appointment could lead to an unnecessary trip or arrangements for leave. | S1 and S2 display the official stage. Suppress an unsupported date and show the reported absence of a confirmed date, or S3 if the source is inconsistent. | G2, G4, G10, G11 |
 | E2 · Requirement state or instruction changed in the explanation | High. Treating *Recibido* as *Validado*, or changing what to bring or where, may delay preparation or cause an unnecessary trip. | S2 reads status and administrative details from official fields and links to the official requirement. Use S3 if the instructions cannot be reconciled with those fields. | G4, G9, G10, G11 |
-| E3 · Previous explanation still displayed after an update | High. The patient may act on an instruction that the hospital changed. | S4 explicitly shows the explanation date and leads to the updated status. The patient chooses whether to request a new explanation. | G9, G11, G14 |
-| E4 · Explanation unavailable or difficult to understand | Medium. The patient may need more time or assistance to identify what the hospital asks. | S5 preserves the official route. S2 offers *Ver información oficial* and *Cerrar*. Consider per-result feedback if the team defines how it would be used. | G5, G6, G8, G9, G15, G16, G17 |
+| E3 · Previous explanation still displayed after an update | High. The patient may act on an instruction that the hospital changed. | S4 shows the date of the earlier explanation and the newer record date, then leads to the updated status. The patient chooses whether to request a new explanation. | G9, G11, G14 |
+| E4 · Explanation unavailable or difficult to understand | Medium. The patient may need more time or assistance to identify what the hospital asks. | S5 preserves the official route. S2 offers *Ver requisito oficial* and *Volver al estado oficial*. Consider per-result feedback if the team defines how it would be used. | G5, G6, G8, G9, G15, G16, G17 |
 
 ### Proposed autonomy contract
 

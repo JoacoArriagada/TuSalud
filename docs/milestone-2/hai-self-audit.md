@@ -1,6 +1,6 @@
 # Tu Salud | HAI baseline self-audit
 
-**Feature.** *Explícame mi espera* is an optional explanation of the institutional status and administrative next step. The team approved the feature. This baseline is a design inspection of the navigable Figma prototype with scripted outputs and fictional data.
+**Feature.** *Explícame mi espera* is an optional explanation of the institutional status and administrative next step. The feature was selected for Milestone 2 and is open for team review. This baseline is a design inspection of the navigable Figma prototype with scripted outputs and fictional data.
 
 **Scope of evidence.** S1 is the official status and feature entry. S2 is the answer with its institutional source. S3 represents missing information. S4 shows an update and leads to an updated status and explanation. S5 represents generation failure. Evidence comes from the rendered mobile frames and the verified prototype links. Participant evaluations and the post-refinement re-audit are pending.
 
