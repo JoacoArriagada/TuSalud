@@ -218,7 +218,7 @@ The high-fidelity prototype covers the mobile experience. The [interface evoluti
 - [Figma design file](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=0-1)
 - [Interactive main-flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=5-2)
 - [AI-assisted flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-352) — simulated explanations and recovery states.
-- [High-fidelity interface annex (PDF)](docs/surface/hi-fi-interfaces.pdf) — the five screens in Figma's *Flujo principal* section (F01–F05), across two pages. AI and secondary states remain available in the Figma file.
+- [High-fidelity interface annex (PDF)](docs/surface/hi-fi-interfaces.pdf) — 10 screens: five main-flow frames (F01–F05) and five complementary screens, across three pages.
 **CU-01 · Access and session**
 
 <p align="center">
@@ -237,6 +237,16 @@ The high-fidelity prototype covers the mobile experience. The [interface evoluti
 <p align="center">
   <a href="docs/surface/screenshots/CU03-Movil-Requisitos.jpg"><img src="docs/surface/screenshots/CU03-Movil-Requisitos.jpg" alt="Surgery requirements list showing pending, received, and validated items" width="240" /></a>
   <a href="docs/surface/screenshots/CU03-Movil-Detalle-Pendiente.jpg"><img src="docs/surface/screenshots/CU03-Movil-Detalle-Pendiente.jpg" alt="Pending referral document with submission instructions" width="240" /></a>
+</p>
+
+**Five complementary screens** — history, stage explanation, institutional help, a received requirement, and waiting without pending tasks.
+
+<p align="center">
+  <a href="docs/surface/screenshots/CU02-Movil-Cambios.jpg"><img src="docs/surface/screenshots/CU02-Movil-Cambios.jpg" alt="Recorded changes in the surgical waiting case" width="175" /></a>
+  <a href="docs/surface/screenshots/CU02-Movil-Significado-Etapa.jpg"><img src="docs/surface/screenshots/CU02-Movil-Significado-Etapa.jpg" alt="Explanation of the reported surgical waiting stage" width="175" /></a>
+  <a href="docs/surface/screenshots/CU02-Movil-Ayuda-Institucion.jpg"><img src="docs/surface/screenshots/CU02-Movil-Ayuda-Institucion.jpg" alt="Institutional guidance and place for inquiries" width="175" /></a>
+  <a href="docs/surface/screenshots/CU03-Movil-Requisito-Recibido.jpg"><img src="docs/surface/screenshots/CU03-Movil-Requisito-Recibido.jpg" alt="Received preoperative examination under review" width="175" /></a>
+  <a href="docs/surface/screenshots/CU02-Movil-Espera-Sin-Tareas.jpg"><img src="docs/surface/screenshots/CU02-Movil-Espera-Sin-Tareas.jpg" alt="Waiting state with no pending action" width="175" /></a>
 </p>
 
 ## 3. AI Usage Log
