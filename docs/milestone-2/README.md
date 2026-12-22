@@ -8,12 +8,12 @@
 |---|---|---|
 | Corrected Milestone 1 | The new Figma file contains the main flow and revised access, contact, postponement, and requirement-detail screens described in Section 1.1. | The repository's high-fidelity PDF and ten screenshot files (five main-flow and five complementary screens) have been refreshed from the new Figma. Review on a physical device remains pending. |
 | One AI feature | *Explícame mi espera* is the selected feature in the primary status flow. The scope, inputs and outputs are defined in Section 2. | The navigable prototype and initial design evidence are linked in Section 2. On-device review is pending. |
-| HAI self-audit | An initial HAI inspection covers the 18 guidelines with screen-level evidence. | Prioritize the unresolved findings with the team, refine the screens, and document the re-audit. |
-| Error and uncertainty | Four candidate AI errors and their screen responses are drafted below. | Confirm the error costs and demonstrate at least three corresponding screen states. |
-| Autonomy contract | Draft action classification below. | Confirm what the AI may do, apply it in the interface and show how the user keeps control. |
+| HAI self-audit | The current Figma prototype has a preliminary screen-level assessment of all 18 HAI guidelines in [hai-self-audit.md](hai-self-audit.md). | Review the judgments with the team, resolve the stale-record return path, and test the remaining design questions with users. |
+| Error and uncertainty | Four scripted uncertainty and error states (IA02–IA05) and a separate date-ambiguity check (IA12) are mapped below. Impact levels are design estimates. | Demonstrate at least three states and validate the estimated costs through evaluation. |
+| Autonomy contract | The levels below map the current on-demand explanation, record-update notice, local feedback flow, and prohibited actions to Figma evidence. | Confirm the boundaries with the team; the current prototype is a simulation and has no live AI or data connection. |
 | Classical heuristic and accessibility evaluations | The complete Milestone 1 interface set provides the inspection baseline. | Incorporate workshop evidence and inspect the complete current product, including the AI addition. Document findings and fixes with evidence. |
 | AI evaluation plan | Draft Wizard of Oz protocol below. | Confirm tasks, participant profiles, oversight, measures and decision criteria. Record the procedure and observations if a session takes place. |
-| AI Usage Log | The repository contains the Milestone 1 log. | Declare tools, instructions and assisted artifacts used in Milestone 2. Record at least three reasoned team decisions per assisted artifact, including accepted and corrected material. |
+| AI Usage Log | The Milestone 2 log now records assistance with the current Figma evidence, HAI assessment, error matrix, and autonomy contract. | Add the team's accepted or revised decisions after review, with at least three reasoned decisions per assisted artifact and evidence of the team's involvement. |
 | Presentation and submission | The rubric allocates 10 minutes to the English presentation and 2 minutes to the Spanish pitch. | Prepare the live mobile or web demonstration, disclose any simulation, and include the Figma and GitLab links in the presentation PDF. Provide the repository appendices as PDFs for submission. |
 
 ### 1.1 Milestone 1 feedback and correction record
@@ -44,94 +44,84 @@
 
 **Inputs and behavior.** Use the current authorized case's official administrative fields and relevant update text. Render the institutional source and update date from the record. If necessary fields are absent, contradictory or superseded, show the appropriate fallback and preserve access to the official status and institutional help. Treat a pending item, a received item and a validated item as distinct states. If the institution explicitly says to keep waiting, preserve that instruction. If the institution has supplied no next step, state that it has supplied none. A date or procedural instruction can appear only when it is explicitly supported by the same case record.
 
-### Prototype states
+### Current prototype states
 
-| Screen | Trigger and visible evidence to design |
+| Screen | Evidence in the current Figma prototype |
 |---|---|
-| S1 · *Mi espera quirúrgica* | Keep the official summary and *Ver requisitos*. The secondary *Explícame mi espera* button sits after *Ver requisitos*. The visible note says *La IA explica lo que informó tu institución. Puede equivocarse*. |
-| S2 · *Explicación con IA* | The explanation includes *Fuente: Centro Hospitalario Demo*, the institution’s update date, *Ver requisito oficial* and *Volver al estado oficial*. For the pending referral example, the summary can repeat the requirement and the existing official instructions to hand in a copy in person at *Admisión · ventanilla 1*. |
-| S3 · *Información insuficiente* | For a missing or contradictory institutional instruction, state what cannot be clarified, for example *La institución aún no informa el próximo paso*. The missing-data scenario offers *Ver estado oficial* and *Ayuda de la institución*. A separate conflicting-data screen is pending. |
-| S4 · *La información se actualizó* | The simulation shows the date of the earlier explanation and the date of the new institutional record, then offers *Revisar estado actualizado*. The user requests a new explanation from the updated status. |
-| S5 · *La explicación no está disponible* | If generation fails, offer *Ver estado oficial* and *Reintentar*. Keep the user on the same case so they can continue without repeating sign-in or reopening it, provided the session is still valid. |
+| [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352) · *Mi espera con asistencia* | Shows the official case and next action, with an optional *Explícame mi espera* control. |
+| [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441) · *Explicación* | Labels the result as AI, shows the hospital source and record date, warns that AI may be wrong, and links to the official requirement. |
+| [IA06](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-484)–[IA12](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-554) · guided questions | Provides questions about missing requirements, status meaning, and surgery date; IA12 separates the document deadline from an unconfirmed surgery date. |
+| [IA02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-577) and [IA14](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1056) · *missing information* | Keep an unreported next step unknown and direct the person to the available record or institutional help. |
+| [IA03](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-603) → [IA10](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-681) / [IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708) · *record updated* | Show the earlier explanation date, the newer record date, and routes to the updated status and explanation. A return path through the official referral can still restore an older status and needs correction. |
+| [IA04](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-629) · *explanation unavailable* | Keeps the official case available and offers a retry. |
+| [IA05](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-655) · *contradictory data* | Hides the conflicting explanation and opens the official referral detail. |
+| [IA09](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1006) → [IA13](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1028) / [IA15](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1042) · *report a problem* | Distinguishes incorrect data from unclear wording. The prototype states that feedback is local and will not be sent to the hospital. |
 
 ### Interactive mobile prototype
 
 - [Main Milestone 2 flow](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=5-2) — simulated ClaveÚnica sign-in → *Mi espera quirúrgica* → requirements and the pending referral detail.
-- [Missing information](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-577) · [Case updated](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-603) · [Explanation unavailable](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-629) · [Contradictory data](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-655) — AI scenarios for review.
-- [Editable Figma design](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=1-4) · [AI-flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-352) · [HAI baseline self-audit](hai-self-audit.md) · [AI Usage Log for Milestone 2](ai-usage-log.md) · [High-fidelity PDF](../surface/hi-fi-interfaces.pdf) · [Interface evolution PDF](../interface-evolution.pdf).
+- [Missing information](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-577) · [Case updated](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-603) · [Explanation unavailable](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-629) · [Contradictory data](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-655) · [Report a problem](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-1006).
+- [Editable Figma design](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=1-4) · [AI-flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-352) · [Current HAI self-audit](hai-self-audit.md) · [AI Usage Log for Milestone 2](ai-usage-log.md) · [High-fidelity PDF](../surface/hi-fi-interfaces.pdf) · [Interface evolution PDF](../interface-evolution.pdf).
 
-The prototype uses scripted outputs and fictional case data. The primary route shows the revised mobile requirement detail. Corrected screens are available in *Flujo principal*, *Consultas y ayuda*, and *Situaciones adversas*; the AI simulation is on *Funcionalidad con IA*. The current Figma links include the main flow and representative AI error states. Verification on a physical device and participant sessions remain pending.
+The prototype uses scripted outputs and fictional case data; it has no live model or hospital connection. The primary route shows the revised requirement detail. The AI simulation is on *Funcionalidad con IA*. The updated HAI audit and matrices map directly to its current frames. The known stale-record return path needs correction, and verification on a physical device and participant sessions remain pending.
 
-## 3. Candidate error and uncertainty matrix
+## 3. Error and uncertainty matrix
 
-Costs are design estimates for prioritization. Evidence of actual user impact will come from evaluation.
+Costs and priorities below are design estimates. The team has not yet measured user impact. Four scripted AI error or uncertainty states are in the current Figma; the fifth row records a foreseeable date misunderstanding.
 
-| Error | User cost and priority | Designed response and evidence target | HAI links |
+| ID / risk | User cost and priority | Current prototype response and evidence | HAI |
 |---|---|---|---|
-| E1 · Unsupported scheduling claim | High. A fabricated date or appointment could lead to an unnecessary trip or arrangements for leave. | S1 and S2 display the official stage. Suppress an unsupported date and show the reported absence of a confirmed date, or S3 if the source is inconsistent. | G2, G4, G10, G11 |
-| E2 · Requirement state or instruction changed in the explanation | High. Treating *Recibido* as *Validado*, or changing what to bring or where, may delay preparation or cause an unnecessary trip. | S2 reads status and administrative details from official fields and links to the official requirement. Use S3 if the instructions cannot be reconciled with those fields. | G4, G9, G10, G11 |
-| E3 · Previous explanation still displayed after an update | High. The patient may act on an instruction that the hospital changed. | S4 shows the date of the earlier explanation and the newer record date, then leads to the updated status. The patient chooses whether to request a new explanation. | G9, G11, G14 |
-| E4 · Explanation unavailable or difficult to understand | Medium. The patient may need more time or assistance to identify what the hospital asks. | S5 preserves the official route. S2 offers *Ver requisito oficial* and *Volver al estado oficial*. Consider per-result feedback if the team defines how it would be used. | G5, G6, G8, G9, G15, G16, G17 |
+| E1 · Missing institutional next step | High. A patient could travel or prepare the wrong item if the interface invents an instruction. | [IA02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-577) says information is insufficient and offers the available record or institutional help. [IA14](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1056) says the institution has not reported a next step. | G1, G2, G10, G11 |
+| E2 · Earlier explanation after a case update | High. The patient could follow an outdated instruction or miss a new update. | [IA03](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-603) distinguishes the 20 October explanation from the 21 October record. [IA10](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-681) and [IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708) show the updated status and explanation. **Known gap:** a route through [R02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-804) can return to the older 20 October status; preserve the updated record before demonstration. | G8, G11, G12 |
+| E3 · Explanation unavailable | Medium. The patient may think the case record is also unavailable or repeat the task unnecessarily. | [IA04](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-629) says the explanation failed, keeps the official status available, and offers a retry. | G2, G8, G9 |
+| E4 · Conflicting delivery location or instruction | High. The patient could go to the wrong service point. | [IA05](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-655) withholds the conflicting explanation and links to the official [R02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-804) referral detail. The conflict detection is simulated. | G2, G9, G10, G11 |
+| U1 · Document deadline mistaken for surgery date | Medium. The patient could plan around a date that applies only to a document. | [IA12](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-554) says that surgery has no confirmed date and that 30 October is the referral-document deadline; [R02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-804) shows the official requirement. | G4, G10, G11 |
 
-### Proposed autonomy contract
+## 4. Autonomy contract
 
-| Level | Behavior and rationale |
-|---|---|
-| Does on its own | Check whether the source is usable and label the explanation with the official date and source. These display actions are reversible and help expose uncertainty. |
-| Does and notifies | If the source changes while a result is open, warn that the explanation belongs to an earlier update. Preserve user control over when to reopen the official status or request another explanation. |
-| Asks permission | Generate or refresh an explanation when the user chooses *Explícame mi espera*. Any future feedback sharing would require an explicit action and a clear description of its effect. |
-| Never does | Confirm or predict dates, update official records, mark a requirement validated, submit documents, contact the hospital, or give medical advice. Errors in those actions could affect preparation, travel or care, while the patient has limited control over reversing the outcome. |
+| Level | Contract in the current design | Evidence and boundary |
+|---|---|---|
+| Does on its own, after the user invokes it | Rephrase only the administrative fields of the currently selected fictional case. Show the institution and record date; do not fill missing values with a guess. | The user opens the feature from [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352). The scripted explanation and source appear in [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441); missing data is handled in [IA02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-577). |
+| Does and notifies, within the update scenario | When the update scenario is opened, explain that the previous response used the 20 October record and that a 21 October record is available. Offer the updated status and explanation. No push notification or background monitoring is implemented. | [IA03](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-603), [IA10](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-681), and [IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708). The return path through the official requirement must retain the newer case context. |
+| Asks permission | The user chooses whether to request an explanation and may choose a suggested question. Feedback choices remain local in this simulation. Any future transmission of feedback would require a separate, explicit confirmation and explanation of its effect. | [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352), [IA06](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-484), [IA09](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1006), [IA13](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1028), and [IA15](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1042). The feedback screens state that comments are not sent to the hospital. |
+| Never does | Predict or assign a surgery date; change the hospital record; validate a requirement; upload a document; book an appointment; contact the institution; or make clinical recommendations. | The AI flow links back to the official case and requirement. No such action or real service connection exists in the prototype. |
 
-## 4. HAI inspection criteria
+The displayed responses are scripted Wizard of Oz states, not generated by a live model. All case details are fictional.
 
-Judgments follow an adaptation of the procedure in Amershi et al. (2019), which rated each example on a 5-point semantic differential. We use a categorical judgment per guideline (Meets, Partial, Does not meet, Not applicable), oriented to design decisions. Every Partial specifies what is met and what is not, and every Not applicable explains why the guideline is irrelevant to the audited feature.
+## 5. HAI inspection and re-audit priorities
 
-**Scope.** The optional explanation of the current surgical waiting status and next action, including its entry point, result, official source or requirement links, uncertainty, stale information and generation failure. The table records inspection targets for S1–S5. The [HAI baseline self-audit](hai-self-audit.md) links initial judgments to the current prototype. Re-audit the affected guidelines following design revisions.
+The [current HAI self-audit](hai-self-audit.md) contains a preliminary judgment for each of the 18 guidelines and links to the new Figma frames. The main re-audit items are:
 
-**Dependency on the HD corrections.** The review versions of UI12, UI14 and UI15 provide candidate reference patterns for return paths and missing information. Verify their equivalents in the AI flow before judging G8, G9 and G10. Preserve the distinction between an instruction to wait and an institution that has yet to report an instruction.
+| Focus | Current evidence | Next review |
+|---|---|---|
+| Missing versus conflicting data | [IA02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-577), [IA14](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1056), [IA05](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-655) | Confirm that users distinguish “no next step reported” from contradictory information and find the official route. |
+| Record freshness and context | [IA03](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-603), [IA10](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-681), [IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708), [R02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-804) | Fix the return path that can restore the older record, then repeat the full update walkthrough. |
+| Source, date, and user control | [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441), [IA12](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-554), [IA09](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1006), [IA13](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1028) | Test whether users can identify the institution's source, distinguish document and surgery dates, and understand that feedback is not sent. |
+| Comprehension and accessibility | [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352), [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441), [IA04](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-629) | Review on device with the planned target users, screen sizes, enlarged text, and assistive technology. No field results are available. |
 
-| Guideline | Screen / flow | Evidence to inspect and applicability to confirm | Linked error or user cost | Design change and re-audit target |
-|---|---|---|---|---|
-| G1 · Make clear what the system can do | S1 | Before opening, look for the name, scope and distinction between the explanation and the official case. | Wrong expectations | Make the scope visible alongside the entry button. |
-| G2 · Make clear how well the system can do what it can do | S1, S2, S3 | Look for an explicit limitation and uncertainty messages specific to absent or conflicting data. | E1 | Verify the wording before the first request and in the fallback. |
-| G3 · Time services based on context | S1, invocation | Candidate Not applicable for proactive timing if the feature is entirely user-invoked and never interrupts the primary flow. Revisit if an automatic suggestion or interruption is added. | Interruption | Test whether the panel opens only after the patient requests it. |
-| G4 · Show contextually relevant information | S2, S3 | Match the explanation to this case, its current stage and its actionable administrative details. | E1, E2 | Compare against the official fields in each scenario. |
-| G5 · Match relevant social norms | S1–S5 | Inspect respectful, plain Chilean Spanish in the entry, explanation and fallback messages. | E4 | Revise institutional jargon or language that treats the patient as responsible for missing data. |
-| G6 · Mitigate social biases | S2, S3 | Compare outputs for fictional users with identical administrative situations. Check that the explanation avoids assumptions about age, kinship, literacy or access. | E4 | Add paired cases and inspect differences in clarity or recommended action. |
-| G7 · Support efficient invocation | S1 | Check whether one labeled control is available where the user sees the next action. | Discoverability | Verify navigation from the button and accessibility of its label. |
-| G8 · Support efficient dismissal | S2–S5 | Check closing and returning to the official status without losing the case or the place in the primary flow. | E4 | Verify the close and back routes on each affected state. |
-| G9 · Support efficient correction | S2–S5 | Check how a patient recovers from a misleading summary, gets the official detail, and flags a misleading result if a control exists. | E2, E3, E4 | Verify source access, recovery controls and handling of the affected result. |
-| G10 · Scope services when in doubt | S3 | Inspect separate responses for missing and conflicting data. Verify that an unknown next step stays unknown. | E1, E2 | Trigger both cases in the demonstration and inspect the official alternatives. |
-| G11 · Make clear why the system did what it did | S2, S4 | Look for the institutional date and source, plus a path to the specific field or update behind the action. A generic source label is limited evidence. | E1, E2, E3 | Verify that the user can trace a summary claim to the underlying record. |
-| G12 · Remember recent interactions | S1–S5 | Candidate Not applicable to AI memory if each request is independent and there are no follow-up turns. Keeping the case open when closing a panel is ordinary navigation. | Repeated effort | Revisit if the feature adds follow-up questions or revision requests. |
-| G13 · Learn from user behavior | S1–S5 | Candidate Not applicable if the feature has no user profiling, behavior-based personalization or learning from individual use. | Unexpected personalization | Confirm the behavior contract. Revisit if feedback changes future results for that user. |
-| G14 · Update and adapt cautiously | S2 → S4 | Verify that a newer hospital update is distinguished from the earlier explanation and does not silently replace it. Confirm independently whether model releases alter behavior during use. | E3 | Run the change scenario and record the visible transition and refresh control. |
-| G15 · Encourage granular feedback | S2 | Check whether feedback can be attached to the specific result. Determine where it goes and whether its benefit warrants the extra interaction. | E4 | Add a result-level control or document the decision to leave it out and the unresolved limitation. |
-| G16 · Convey the consequences of user actions | S2 feedback, if added | Inspect the visible explanation of how a feedback or correction action affects later behavior. Candidate Not applicable if no interaction has such an effect and no feedback is captured. | E4 | Reassess once the feedback design is decided and verify that the interface makes accurate claims. |
-| G17 · Provide global controls | S1 and any AI preference | Verify access to the full official flow without invoking AI and check whether a persistent AI preference is justified. | E4 | Inspect the official route from every AI state and record what global controls the final design actually provides. |
-| G18 · Notify users about changes | Entry to the feature after a capability change | Inspect a capability-change notice if the design contemplates continuing use across releases. A patient case update is separate from a change to what the AI can do. | Misaligned expectations | Define and demonstrate the release-notice state, or document why capability updates are outside the audited design. |
+For each design change, retain the affected screen/control, linked error and estimated cost, decision, and revised HAI judgment. The planned user evaluation has not been completed.
 
-For each revision, record the guideline, initial judgment, exact affected screen and control, linked error and cost, revision and final judgment with evidence. Retain remaining partial and unmet judgments with a reason.
+## 6. Draft evaluation plan
 
-## 5. Draft evaluation plan
+Compare the official status view with and without the optional explanation. Use comparable fictional scripts and alternate which version is shown first. Cover people with limited mobile experience, patients planning around work or travel, and people who help a patient coordinate the process where feasible. The team may simulate responses with predefined Wizard of Oz data. Explain the simulation to participants.
 
-Compare the official status view with and without the optional explanation. Use two comparable fictional scripts and alternate which version is shown first. Cover people with limited mobile experience, patients planning around work or travel, and people who help a patient coordinate the process where feasible. The team can simulate the model with predefined data and Wizard of Oz responses. Explain the simulation during the classroom demonstration and to participants in the study briefing.
+Ask participants to identify the current stage and whether a surgery date is confirmed, say what to bring and where, distinguish *Recibido* from *Validado*, and recover from incomplete, stale, unavailable, or contradictory explanations. Record task success, first action, backtracking, time to find the official record, whether the person treats AI text as official, and any critical misunderstanding about dates, locations, or required actions. Treat cost ratings as estimates until these observations exist.
 
-Ask participants to identify the current stage and whether there is a confirmed date, explain what to bring and where, distinguish *Recibido* from *Validado*, and recover when the explanation is uncertain or unavailable. Record whether each answer matches the source, whether participants find the official record without help, whether they treat the AI text as official, the time to find the next step and the critical misunderstandings. A critical misunderstanding about a date, delivery location or required action triggers a design review even if the experience is quicker. Record the sample and limits of any completed evaluation.
+## 7. Team decisions to confirm
 
-## 6. Team decisions to confirm
+- Confirm the error priorities and the return-path issue in E2 before the live demonstration.
+- Agree whether the feedback flow should remain local or whether a future service would collect and resolve reports.
+- Review the HAI judgments, especially partial findings and the reasons for Not applicable.
+- Decide which screens and tasks the team will use in the HAI and Wizard of Oz demonstration.
 
-- The prototype findings to prioritize for redesign and the evidence to retain for the re-audit.
-- Any comments that explain the individual *Regular* ratings for the Canvas, personas or benchmark, and the location of workshop reports on Nielsen heuristics and accessibility.
-- Which states the team will demonstrate and which evidence is suitable for a before/after HAI comparison.
-
-**AI assistance to record.** ChatGPT/Codex assisted with reading the rubric, identifying repository evidence, drafting this working document, proposing candidate AI states and errors, and creating and checking the nine HD review frames in Figma. Record the team's decisions about which designs to accept or correct, with reasoning for each assisted artifact.
+**AI assistance to record.** ChatGPT/Codex helped compare the current Figma frames with the HAI guidelines, map screen-level evidence, and revise the error matrix and autonomy contract. The findings remain a preliminary design inspection; the team has not confirmed the priorities or completed participant testing.
 
 ## Project sources
 
-- [Tu Salud README at the reviewed GitLab commit](https://gitlab.com/proyectos-dci/2026-2/icc612-ux-design/-/blob/dc1c4ff4/README.md)
+- [Current Tu Salud Figma design](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=0-1)
+- [AI-assisted prototype flow](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-352)
+- [Current HAI self-audit](hai-self-audit.md)
+- [Milestone 2 AI Usage Log](ai-usage-log.md)
 - [Milestone 1 AI Usage Log](../AI_USAGE_LOG.md)
-- [Customer Journey Map](https://gitlab.com/proyectos-dci/2026-2/icc612-ux-design/-/blob/main/docs/Customer_Journey.png)
-- [Milestone 1 mobile status screen](https://gitlab.com/proyectos-dci/2026-2/icc612-ux-design/-/blob/main/docs/surface/screenshots/CU02-Movil-Estado.jpg)
 - ICC612 project rubric, pp. 4–5, and HAI self-audit guide, pp. 2–5 and 8–9.
 - [Amershi et al. (2019), Guidelines for Human–AI Interaction](https://doi.org/10.1145/3290605.3300233)
