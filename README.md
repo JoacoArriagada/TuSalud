@@ -207,7 +207,7 @@ The classroom sketches explored how patients could understand their current surg
 - **Surgical waiting status (CU-02).** The paper sketch paired a progress overview with a detailed timeline. The low-fi kept those views separate and linked the timeline to pending requirements. In HD, **Mi espera quirúrgica** shows the reported stage, the latest update, and the next action together. **Cambios** keeps the dated events available for patients who want to understand what changed.
 - **Preparation and requirements (CU-03).** The paper sketch linked the checklist to instructions for a single item. The low-fi made the **Pendiente**, **Recibido**, and **Validado** states explicit. In HD, opening the pending **Documento de derivación** shows what to bring and where to submit it in the demo case. The labels help patients tell which items still require action.
 
-See the [interface evolution appendix (PDF)](docs/interface-evolution.pdf) for the digitized sketches, low-fi wireframes, and HD screens side by side. The [final high-fidelity prototype](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=2-43) shows the consultation flow.
+See the [interface evolution appendix (PDF)](docs/interface-evolution.pdf) for the digitized sketches, low-fi wireframes, HD screens, and the Hito 2 correction map. The [current Figma main-flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=5-2) shows the five-screen consultation path.
 
 ### 2.5 Surface Plane
 
@@ -215,10 +215,10 @@ See the [interface evolution appendix (PDF)](docs/interface-evolution.pdf) for t
 
 The high-fidelity prototype covers the mobile experience. The [interface evolution appendix](docs/interface-evolution.pdf) shows the progression from paper sketches and low-fidelity wireframes to these screens.
 
-- [Figma design file](https://www.figma.com/design/TsHsKfWw82yhAjKT8TtK6a/Tu-Salud-%E2%80%94-Prototipo-de-consulta-de-espera-quir%C3%BArgica?node-id=0-1&t=GE7OnFZVc22Wl8gv-1)
-- [Interactive Figma prototype](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=2-43)
-- [High-fidelity interface annex (PDF)](docs/surface/hi-fi-interfaces.pdf) — 32 mobile interfaces and states across eight pages. The captures show each screen's initial viewport.
-
+- [Figma design file](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=0-1)
+- [Interactive main-flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=5-2)
+- [AI-assisted flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-352) — simulated explanations and recovery states.
+- [High-fidelity interface annex (PDF)](docs/surface/hi-fi-interfaces.pdf) — 32 current mobile screens and states across eight pages, four per page, including corrected Hito 1 screens and the Hito 2 AI flow.
 **CU-01 · Access and session**
 
 <p align="center">
