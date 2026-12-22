@@ -1,0 +1,72 @@
+# Classical heuristic evaluation — Milestone 2
+
+**Status:** Preliminary AI-assisted desk review of the current Figma prototype. Team validation is pending. No participant sessions were conducted for this review.
+
+## Scope and method
+
+The review covers the five main-flow frames F01–F05 and the AI feature screens that affect the same patient tasks: IA00–IA05, IA10–IA12 and IA14. It also checks the official requirement route R02. The focus is on finding the current waiting stage, the next action, the requirement status and the correct source when an AI explanation is uncertain.
+
+The review applies Nielsen’s ten usability heuristics to visible frames and to targeted prototype routes. The route IA03 → IA10/IA11 → R02 → Estado was checked in the Figma interaction map. This is a design inspection; it does not establish success with users or verify every one of the prototype’s 281 interactions.
+
+Severity and frequency use the 0–4 scale proposed on the Figma “Plan de prueba y exposición” page. Severity: 0 none, 1 cosmetic, 2 minor, 3 major, 4 critical. Frequency: 0 not expected in the reviewed flow, 1 rare, 2 occasional, 3 common, 4 every attempt of the relevant flow. The ranking score is the mean of severity and frequency. Scores are preliminary judgments, not measured user-impact data.
+
+## Findings
+
+| ID | Heuristic | Screen and observation | Severity | Frequency | Mean | Status |
+|---|---|---|---:|---:|---:|---|
+| H-01 | Match to the real world; error prevention | F02 resembles a ClaveÚnica sign-in screen and shows authentication fields, but no visible notice identifies it as a simulation. | 2 | 4 | 3.0 | Open |
+| H-02 | Visibility of system status; explanations | IA01 shows the explanation, an AI warning and a route to the official requirement, but its rendered screen does not show the institution or record date. | 3 | 4 | 3.5 | Open |
+| H-03 | User control; consistency; visibility of status | In the updated-record route, IA11 links to R02. R02’s Estado tab routes to IA00, which shows the earlier 20 Oct record after the 21 Oct update. | 3 | 2 | 2.5 | Open |
+
+### H-01 · Label the simulated sign-in
+
+F02 has ClaveÚnica branding and RUN/password fields. A participant could mistake the screen for a live service or try to enter real credentials. The current Figma is a simulation and does not connect to ClaveÚnica, but the screen itself should say so.
+
+**Suggested correction:** add a visible, persistent notice such as “Simulación de acceso. No ingreses tus credenciales reales.” Do not ask test participants to enter actual credentials.
+
+![Annotated F02 capture showing the missing simulation notice](evidence/H01-F02-simulated-signin.png)
+
+[F02 in the current Figma file](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=5-3)
+
+### H-02 · Show the source and date beside the AI explanation
+
+IA01 tells the patient that AI can be wrong and provides a link to the official requirement. In the rendered frame, the institution and record date are not visible beside the explanation. The patient must leave the explanation to check its source and freshness.
+
+**Suggested correction:** show the institution and update date next to the explanation, for example “Centro Hospitalario Demo · Actualizado el 20 oct 2026”, and retain the official-record link. This finding also corrects the earlier documentation claim that IA01 visibly showed those details.
+
+![Annotated IA01 capture showing that the institution and record date are not visible](evidence/H02-IA01-source-date.png)
+
+[IA01 in the current Figma file](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441)
+
+### H-03 · Preserve the updated record after following the official link
+
+The Figma interaction map confirms this route: IA11 → R02; from R02, Estado opens IA00. IA11 describes the updated case, while IA00 displays the earlier 20 Oct status. This can make an older view appear current after the patient has checked the official requirement.
+
+**Suggested correction:** preserve the active 21 Oct record context when returning, or clearly label the earlier record and give the patient an explicit route to the current one. Recheck the complete route after the change.
+
+![Annotated IA11 capture showing the official-record action connected to the stale return path](evidence/H03-stale-record-return.png)
+
+[IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708) · [R02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-804) · [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352)
+
+## Heuristic coverage notes
+
+| Nielsen heuristic | Evidence reviewed | Preliminary result |
+|---|---|---|
+| 1. Visibility of system status | F03 shows the reported stage, last update and next action. IA03 and IA04 provide update and failure messages. | Generally clear in the reviewed frames. H-02 and H-03 remain open. |
+| 2. Match between system and the real world | The main flow uses patient-facing Spanish and names the document, location and deadline. | H-01: the simulated authentication screen may be mistaken for a live service. |
+| 3. User control and freedom | F05 has a labeled return action; AI screens offer routes to the official record or the main case. | Routes are visible. H-03 shows that one return route can restore an older status. |
+| 4. Consistency and standards | F04 labels Pending, Under review and Validated with text, icons and color. | Labels are distinct in the list. Recheck consistency across the updated-record route. |
+| 5. Error prevention | IA02, IA04 and IA05 distinguish missing information, an unavailable explanation and conflicting data. | Recovery choices are visible. H-01 should be addressed before sign-in demonstrations. |
+| 6. Recognition rather than recall | F03 shows the next action; F04 lists requirement states; F05 groups submission mode, place and deadline. | Clear in the sampled frames. |
+| 7. Flexibility and efficiency of use | AI is optional and the main status and requirements routes remain available. | No major issue observed in the sampled screens. |
+| 8. Aesthetic and minimalist design | The primary screens use a clear heading, status card and action hierarchy. | No major overload observed in the sampled frames. |
+| 9. Help users recognize, diagnose and recover from errors | IA02, IA04 and IA05 explain the condition and offer a next route. | Recovery is visible in these frames; user comprehension remains untested. |
+| 10. Help and documentation | F03 and F04 expose institutional help; AI states retain access to official information. | Help routes are visible. H-02 weakens source checking inside the explanation. |
+
+## Review limitations and next steps
+
+- Ask the team to confirm the findings and provisional scores.
+- Resolve H-01 and H-02 before treating the sign-in and AI explanation as finished.
+- Resolve H-03 and repeat the IA11 → R02 → Estado route before demonstrating the updated-record scenario.
+- Reinspect the changed frames and record whether each finding is fixed, still open or not applicable.
+- Keep the “no participant testing” and “no device testing” limitations explicit until those activities occur.

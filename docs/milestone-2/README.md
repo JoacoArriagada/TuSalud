@@ -11,8 +11,8 @@
 | HAI self-audit | The current Figma prototype has a preliminary screen-level assessment of all 18 HAI guidelines in [hai-self-audit.md](hai-self-audit.md). | Review the judgments with the team, resolve the stale-record return path, and test the remaining design questions with users. |
 | Error and uncertainty | Four scripted uncertainty and error states (IA02–IA05) and a separate date-ambiguity check (IA12) are mapped below. Impact levels are design estimates. | Demonstrate at least three states and validate the estimated costs through evaluation. |
 | Autonomy contract | The levels below map the current on-demand explanation, record-update notice, local feedback flow, and prohibited actions to Figma evidence. | Confirm the boundaries with the team; the current prototype is a simulation and has no live AI or data connection. |
-| Classical heuristic and accessibility evaluations | The complete Milestone 1 interface set provides the inspection baseline. | Incorporate workshop evidence and inspect the complete current product, including the AI addition. Document findings and fixes with evidence. |
-| AI evaluation plan | Draft Wizard of Oz protocol below. | Confirm tasks, participant profiles, oversight, measures and decision criteria. Record the procedure and observations if a session takes place. |
+| Classical heuristic and accessibility evaluations | Preliminary AI-assisted reviews are in [heuristic-evaluation.md](heuristic-evaluation.md) and [accessibility-evaluation.md](accessibility-evaluation.md), with three annotated captures. | Team validation, prototype corrections, contrast measurement, assistive-technology and device checks, and re-audit remain pending. |
+| AI evaluation plan | A runnable but not yet executed protocol is in [wizard-of-oz-protocol.md](wizard-of-oz-protocol.md). The Figma proposal uses six participants and a 5/6 exploratory target. | Confirm the participant plan and team roles. Conduct sessions only after deciding how to handle the open prototype findings; report anonymized observations if sessions take place. |
 | AI Usage Log | The Milestone 2 log now records assistance with the current Figma evidence, HAI assessment, error matrix, and autonomy contract. | Add the team's accepted or revised decisions after review, with at least three reasoned decisions per assisted artifact and evidence of the team's involvement. |
 | Presentation and submission | The rubric allocates 10 minutes to the English presentation and 2 minutes to the Spanish pitch. | Prepare the live mobile or web demonstration, disclose any simulation, and include the Figma and GitLab links in the presentation PDF. Provide the repository appendices as PDFs for submission. |
 
@@ -49,7 +49,7 @@
 | Screen | Evidence in the current Figma prototype |
 |---|---|
 | [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352) · *Mi espera con asistencia* | Shows the official case and next action, with an optional *Explícame mi espera* control. |
-| [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441) · *Explicación* | Labels the result as AI, shows the hospital source and record date, warns that AI may be wrong, and links to the official requirement. |
+| [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441) · *Explicación* | Labels the result as AI, warns that AI may be wrong, and links to the official requirement. The rendered frame does not visibly show the institution or record date; this is open finding H-02. |
 | [IA06](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-484)–[IA12](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-554) · guided questions | Provides questions about missing requirements, status meaning, and surgery date; IA12 separates the document deadline from an unconfirmed surgery date. |
 | [IA02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-577) and [IA14](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1056) · *missing information* | Keep an unreported next step unknown and direct the person to the available record or institutional help. |
 | [IA03](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-603) → [IA10](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-681) / [IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708) · *record updated* | Show the earlier explanation date, the newer record date, and routes to the updated status and explanation. A return path through the official referral can still restore an older status and needs correction. |
@@ -81,7 +81,7 @@ Costs and priorities below are design estimates. The team has not yet measured u
 
 | Level | Contract in the current design | Evidence and boundary |
 |---|---|---|
-| Does on its own, after the user invokes it | Rephrase only the administrative fields of the currently selected fictional case. Show the institution and record date; do not fill missing values with a guess. | The user opens the feature from [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352). The scripted explanation and source appear in [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441); missing data is handled in [IA02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-577). |
+| Does on its own, after the user invokes it | Rephrase only administrative fields for the selected fictional case. The intended behavior is to show institution and record date and never fill missing values with a guess. | IA00 opens the feature. IA01 currently warns and links to R02, but the institution and date are not visible in its rendered frame (H-02). Missing data is handled in IA02. |
 | Does and notifies, within the update scenario | When the update scenario is opened, explain that the previous response used the 20 October record and that a 21 October record is available. Offer the updated status and explanation. No push notification or background monitoring is implemented. | [IA03](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-603), [IA10](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-681), and [IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708). The return path through the official requirement must retain the newer case context. |
 | Asks permission | The user chooses whether to request an explanation and may choose a suggested question. Feedback choices remain local in this simulation. Any future transmission of feedback would require a separate, explicit confirmation and explanation of its effect. | [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352), [IA06](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-484), [IA09](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1006), [IA13](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1028), and [IA15](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1042). The feedback screens state that comments are not sent to the hospital. |
 | Never does | Predict or assign a surgery date; change the hospital record; validate a requirement; upload a document; book an appointment; contact the institution; or make clinical recommendations. | The AI flow links back to the official case and requirement. No such action or real service connection exists in the prototype. |
@@ -101,11 +101,9 @@ The [current HAI self-audit](hai-self-audit.md) contains a preliminary judgment 
 
 For each design change, retain the affected screen/control, linked error and estimated cost, decision, and revised HAI judgment. The planned user evaluation has not been completed.
 
-## 6. Draft evaluation plan
+## 6. AI evaluation plan
 
-Compare the official status view with and without the optional explanation. Use comparable fictional scripts and alternate which version is shown first. Cover people with limited mobile experience, patients planning around work or travel, and people who help a patient coordinate the process where feasible. The team may simulate responses with predefined Wizard of Oz data. Explain the simulation to participants.
-
-Ask participants to identify the current stage and whether a surgery date is confirmed, say what to bring and where, distinguish *Recibido* from *Validado*, and recover from incomplete, stale, unavailable, or contradictory explanations. Record task success, first action, backtracking, time to find the official record, whether the person treats AI text as official, and any critical misunderstanding about dates, locations, or required actions. Treat cost ratings as estimates until these observations exist.
+The [Wizard of Oz protocol](wizard-of-oz-protocol.md) defines the comparison, participant target, scripted responses, observation measures and blank record sheet. It compares the official-only route with the optional AI explanation and alternates the order. The current Figma page proposes six participants and a 5-of-6 exploratory success target; the team must confirm both before recruiting. No sessions or participant observations have been completed.
 
 ## 7. Team decisions to confirm
 
@@ -113,6 +111,8 @@ Ask participants to identify the current stage and whether a surgery date is con
 - Agree whether the feedback flow should remain local or whether a future service would collect and resolve reports.
 - Review the HAI judgments, especially partial findings and the reasons for Not applicable.
 - Decide which screens and tasks the team will use in the HAI and Wizard of Oz demonstration.
+- Review the three open heuristic findings (H-01 to H-03) and accessibility limits before the live demonstration or any participant session.
+- Confirm the proposed six-participant target, the 5/6 exploratory success criterion, and the facilitator/operator and observer.
 
 **AI assistance to record.** ChatGPT/Codex helped compare the current Figma frames with the HAI guidelines, map screen-level evidence, and revise the error matrix and autonomy contract. The findings remain a preliminary design inspection; the team has not confirmed the priorities or completed participant testing.
 
