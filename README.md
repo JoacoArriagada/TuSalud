@@ -257,4 +257,9 @@ The Milestone 1 log records how the team used ChatGPT/Codex. It includes the pro
 
 ## 4. Milestone 2
 
-*Explícame mi espera* is the selected AI feature for Milestone 2. It provides an optional explanation of the institution-reported status and next step. The [Milestone 2 working documentation](docs/milestone-2/README.md) records the feedback, revised mobile screens, AI design, HAI self-audit worksheet, and evaluation plan.
+*Explícame mi espera* is the selected AI feature for Milestone 2. It provides an optional explanation of the institution-reported status and next step. The [Milestone 2 documentation](docs/milestone-2/README.md) records the feedback, revised mobile screens, AI design, HAI self-audit, evaluation plan, and exploratory participant feedback.
+
+- [Final presentation in English (PDF)](docs/milestone-2/presentacion-hito-2.pdf)
+- [Two-minute pitch in Spanish (PDF)](docs/milestone-2/pitch-hito-2.pdf)
+- [Timed presentation and pitch script](docs/milestone-2/presentation-and-pitch.md)
+- [Participant feedback](docs/milestone-2/usability-participant-feedback.md)
