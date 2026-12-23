@@ -5,8 +5,8 @@ Working branch: [`hito-2/tu-salud`](https://gitlab.com/proyectos-dci/2026-2/icc6
 
 This run-of-show follows the Milestone 2 rubric: a final presentation in English of no more than 10 minutes, followed by a Spanish pitch of no more than 2 minutes. It uses the current Figma file and distinguishes the course scenario from user research. The team has not completed participant testing.
 
-- [Canva · English final presentation](https://www.canva.com/d/M1MLgjUDjnIETQE)
-- [Canva · Spanish two-minute pitch](https://www.canva.com/d/2-tlxC15enKtixD)
+- [Canva · English final presentation](https://www.canva.com/d/rEmkkjaK34AjoDP)
+- [Canva · Spanish two-minute pitch](https://www.canva.com/d/L-eWuJYpr0VbsMa)
 
 ## Final presentation · English · 9:50
 
