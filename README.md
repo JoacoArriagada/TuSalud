@@ -28,6 +28,7 @@ This repository documents the project introduction, Value Proposition Canvas, th
   - [2.5 Surface Plane](#25-surface-plane)
     - [2.5.1 High-fidelity Interfaces](#251-high-fidelity-interfaces)
 - [3. AI Usage Log](#3-ai-usage-log)
+- [4. Milestone 2](#4-milestone-2)
 
 ## 1. Introduction
 
@@ -206,7 +207,7 @@ The classroom sketches explored how patients could understand their current surg
 - **Surgical waiting status (CU-02).** The paper sketch paired a progress overview with a detailed timeline. The low-fi kept those views separate and linked the timeline to pending requirements. In HD, **Mi espera quirúrgica** shows the reported stage, the latest update, and the next action together. **Cambios** keeps the dated events available for patients who want to understand what changed.
 - **Preparation and requirements (CU-03).** The paper sketch linked the checklist to instructions for a single item. The low-fi made the **Pendiente**, **Recibido**, and **Validado** states explicit. In HD, opening the pending **Documento de derivación** shows what to bring and where to submit it in the demo case. The labels help patients tell which items still require action.
 
-See the [interface evolution appendix (PDF)](docs/interface-evolution.pdf) for the digitized sketches, low-fi wireframes, and HD screens side by side. The [final high-fidelity prototype](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=2-43) shows the consultation flow.
+See the [interface evolution appendix (PDF)](docs/interface-evolution.pdf) for the digitized sketches, low-fi wireframes, HD screens, and the Hito 2 correction map. The [current Figma main-flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=5-2) shows the five-screen consultation path.
 
 ### 2.5 Surface Plane
 
@@ -214,10 +215,10 @@ See the [interface evolution appendix (PDF)](docs/interface-evolution.pdf) for t
 
 The high-fidelity prototype covers the mobile experience. The [interface evolution appendix](docs/interface-evolution.pdf) shows the progression from paper sketches and low-fidelity wireframes to these screens.
 
-- [Figma design file](https://www.figma.com/design/TsHsKfWw82yhAjKT8TtK6a/Tu-Salud-%E2%80%94-Prototipo-de-consulta-de-espera-quir%C3%BArgica?node-id=0-1&t=GE7OnFZVc22Wl8gv-1)
-- [Interactive Figma prototype](https://www.figma.com/proto/TsHsKfWw82yhAjKT8TtK6a?node-id=2-43)
-- [High-fidelity interface annex (PDF)](docs/surface/hi-fi-interfaces.pdf) — 32 mobile interfaces and states across eight pages. The captures show each screen's initial viewport.
-
+- [Figma design file](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=0-1)
+- [Interactive main-flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=5-2)
+- [AI-assisted flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-352) — simulated explanations and recovery states.
+- [High-fidelity interface annex (PDF)](docs/surface/hi-fi-interfaces.pdf) — 10 screens: five main-flow frames (F01–F05) and five complementary screens, across three pages.
 **CU-01 · Access and session**
 
 <p align="center">
@@ -229,7 +230,6 @@ The high-fidelity prototype covers the mobile experience. The [interface evoluti
 
 <p align="center">
   <a href="docs/surface/screenshots/CU02-Movil-Estado.jpg"><img src="docs/surface/screenshots/CU02-Movil-Estado.jpg" alt="Hospital-reported surgical waiting stage, update date, and next action" width="240" /></a>
-  <a href="docs/surface/screenshots/CU02-Movil-Cambios.jpg"><img src="docs/surface/screenshots/CU02-Movil-Cambios.jpg" alt="Dated history of recorded changes to the surgical wait" width="240" /></a>
 </p>
 
 **CU-03 · Surgery requirements**
@@ -239,8 +239,27 @@ The high-fidelity prototype covers the mobile experience. The [interface evoluti
   <a href="docs/surface/screenshots/CU03-Movil-Detalle-Pendiente.jpg"><img src="docs/surface/screenshots/CU03-Movil-Detalle-Pendiente.jpg" alt="Pending referral document with submission instructions" width="240" /></a>
 </p>
 
+**Five complementary screens** — history, stage explanation, institutional help, a received requirement, and waiting without pending tasks.
+
+<p align="center">
+  <a href="docs/surface/screenshots/CU02-Movil-Cambios.jpg"><img src="docs/surface/screenshots/CU02-Movil-Cambios.jpg" alt="Recorded changes in the surgical waiting case" width="175" /></a>
+  <a href="docs/surface/screenshots/CU02-Movil-Significado-Etapa.jpg"><img src="docs/surface/screenshots/CU02-Movil-Significado-Etapa.jpg" alt="Explanation of the reported surgical waiting stage" width="175" /></a>
+  <a href="docs/surface/screenshots/CU02-Movil-Ayuda-Institucion.jpg"><img src="docs/surface/screenshots/CU02-Movil-Ayuda-Institucion.jpg" alt="Institutional guidance and place for inquiries" width="175" /></a>
+  <a href="docs/surface/screenshots/CU03-Movil-Requisito-Recibido.jpg"><img src="docs/surface/screenshots/CU03-Movil-Requisito-Recibido.jpg" alt="Received preoperative examination under review" width="175" /></a>
+  <a href="docs/surface/screenshots/CU02-Movil-Espera-Sin-Tareas.jpg"><img src="docs/surface/screenshots/CU02-Movil-Espera-Sin-Tareas.jpg" alt="Waiting state with no pending action" width="175" /></a>
+</p>
+
 ## 3. AI Usage Log
 
 The Milestone 1 log records how the team used ChatGPT/Codex. It includes the prompts, the team's HD design decisions and their rationale, and links to the screens that illustrate them.
 
 [Read the Milestone 1 AI Usage Log](docs/AI_USAGE_LOG.md)
+
+## 4. Milestone 2
+
+*Explícame mi espera* is the selected AI feature for Milestone 2. It provides an optional explanation of the institution-reported status and next step. The [Milestone 2 documentation](docs/milestone-2/README.md) records the feedback, revised mobile screens, AI design, HAI self-audit, evaluation plan, and exploratory participant feedback.
+
+- [Final presentation in English (PDF)](docs/milestone-2/presentacion-hito-2.pdf)
+- [Two-minute pitch in Spanish (PDF)](docs/milestone-2/pitch-hito-2.pdf)
+- [Timed presentation and pitch script](docs/milestone-2/presentation-and-pitch.md)
+- [Participant feedback](docs/milestone-2/usability-participant-feedback.md)
