@@ -16,7 +16,7 @@ Severity and frequency use the 0–4 scale proposed on the Figma “Plan de prue
 |---|---|---|---:|---:|---:|---|
 | H-01 | Match to the real world; error prevention | F02 now displays “Simulación · No uses datos reales”; the same notice appears in FC02. | 2 | 4 | 3.0 | Corrected in design; participant review pending |
 | H-02 | Visibility of system status; explanations | IA01 now displays the fictional institution and record date alongside the explanation. The default FC15 answer also displays them. | 3 | 4 | 3.5 | Corrected in design; participant review pending |
-| H-03 | User control; consistency; visibility of status | In the updated-record route, IA11 links to R02. R02’s Estado tab routes to IA00, which shows the earlier 20 Oct record after the 21 Oct update. | 3 | 2 | 2.5 | Open |
+| H-03 | User control; consistency; visibility of status | The route IA11 → R02 → Estado previously returned to the older IA00 record. The revised wiring sends users back to IA10 when they came from the updated record. | 3 | 2 | 2.5 | Corrected in interaction map; live walkthrough pending |
 
 ### H-01 · Label the simulated sign-in
 
@@ -44,7 +44,9 @@ Severity and frequency use the 0–4 scale proposed on the Figma “Plan de prue
 
 ### H-03 · Preserve the updated record after following the official link
 
-The Figma interaction map confirms this route: IA11 → R02; from R02, Estado opens IA00. IA11 describes the updated case, while IA00 displays the earlier 20 Oct status. This can make an older view appear current after the patient has checked the official requirement.
+**Reinspection, 23 December:** IA10 and IA11 mark the updated context when opening R02. Estado in R02 and R01 now routes to IA10 for that context; ordinary context routes to IA00. IA10 visibly shows “Registro actualizado: 21 oct 2026”. This was checked against the saved interaction map and a rendered capture; a live walkthrough and user testing remain pending. [Updated status capture](evidence/2026-12-23-IA10-updated-record.png).
+
+**Original finding:** IA11 → R02 → Estado opened IA00, which displayed the earlier 20 October status after the updated record had been viewed. The revised conditional return is described above and remains to be exercised live.
 
 **Suggested correction:** preserve the active 21 Oct record context when returning, or clearly label the earlier record and give the patient an explicit route to the current one. Recheck the complete route after the change.
 
@@ -56,9 +58,9 @@ The Figma interaction map confirms this route: IA11 → R02; from R02, Estado op
 
 | Nielsen heuristic | Evidence reviewed | Preliminary result |
 |---|---|---|
-| 1. Visibility of system status | F03 shows the reported stage, last update and next action. IA03 and IA04 provide update and failure messages. | H-02 is corrected in the inspected design; H-03 remains open. |
+| 1. Visibility of system status | F03 shows the reported stage, last update and next action. IA03 and IA04 provide update and failure messages. | H-02 is corrected in the inspected design; the revised H-03 interaction still needs a live walkthrough. |
 | 2. Match between system and the real world | The main flow uses patient-facing Spanish and names the document, location and deadline. | H-01 is corrected in the inspected frames. Check whether participants understand the label. |
-| 3. User control and freedom | F05 has a labeled return action; AI screens offer routes to the official record or the main case. | Routes are visible. H-03 shows that one return route can restore an older status. |
+| 3. User control and freedom | F05 has a labeled return action; AI screens offer routes to the official record or the main case. | The H-03 interaction map now distinguishes the updated and original contexts; confirm this behavior in a live walkthrough. |
 | 4. Consistency and standards | F04 labels Pending, Under review and Validated with text, icons and color. | Labels are distinct in the list. Recheck consistency across the updated-record route. |
 | 5. Error prevention | IA02, IA04 and IA05 distinguish missing information, an unavailable explanation and conflicting data. | Recovery choices are visible. F02 and FC02 now identify the simulated sign-in. |
 | 6. Recognition rather than recall | F03 shows the next action; F04 lists requirement states; F05 groups submission mode, place and deadline. | Clear in the sampled frames. |
@@ -71,6 +73,6 @@ The Figma interaction map confirms this route: IA11 → R02; from R02, Estado op
 
 - Ask the team to confirm the findings and provisional scores.
 - Recheck H-01 and H-02 with the team and during user evaluation; visual corrections are present.
-- Resolve H-03 and repeat the IA11 → R02 → Estado route before demonstrating the updated-record scenario.
+- Repeat the IA11 → R02 → Estado route in the live prototype before demonstrating the updated-record scenario.
 - Reinspect the changed frames and record whether each finding is fixed, still open or not applicable.
 - Keep the “no participant testing” and “no device testing” limitations explicit until those activities occur.

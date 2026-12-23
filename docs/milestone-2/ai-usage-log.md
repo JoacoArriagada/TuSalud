@@ -29,4 +29,9 @@ Approval recorded: the user confirmed *Explícame mi espera* as the feature for 
 | HAI and heuristic reinspection | Mark H-01 and H-02 as corrected in the inspected design, retain the earlier annotated images as historical evidence, and leave G11/G12 partial and H-03 open because the shared official requirement still returns to the earlier record. No user or device outcome is inferred from a screenshot. |
 | Accessibility and evaluation plan | Add a note describing the visual reinspection, retain unmeasured contrast and assistive-technology checks as pending, and update the Wizard of Oz protocol without inventing sessions or results. |
 
-**Decision status.** The user reported team approval of the Figma corrections, HAI self-audit, and AI Usage Log. This does not establish participant results or close the H-03 defect. The earlier restriction on AI-assisted low-fidelity work remains disclosed in the Milestone 1 log.
+**Decision status.** The user reported team approval of the Figma corrections, HAI self-audit, and AI Usage Log. This approval does not establish participant results. H-03 was subsequently revised as described below and awaits a live walkthrough. The earlier restriction on AI-assisted low-fidelity work remains disclosed in the Milestone 1 log.
+
+
+## Updated-record navigation and evaluation plan · 23 December 2026
+
+ChatGPT/Codex revised the prototype at the user's request. The official-record link from IA10/IA11 stores the updated context; Estado on R02/R01 selects the updated or original status according to that context; sign-out and the original IA00 state reset it. IA10 labels the 21 October demo record. This avoids silently returning to the older status while preserving the original scenario. The saved interaction map and screenshot were inspected; the live end-to-end walkthrough remains pending. The Wizard of Oz plan now has a balanced condition order, scenario allocation, timing, and proposed team roles; no session or team assignment is claimed to have occurred.
