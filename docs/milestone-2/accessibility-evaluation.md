@@ -36,3 +36,8 @@ This is limited visual evidence. Contrast, full-screen scrolling, keyboard focus
 - [AI-assisted flow](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-352)
 
 After a Figma change, record the affected screen, the check repeated, the outcome and a capture. After implementation, repeat the checks with the actual device/browser and assistive technology.
+
+
+## Reinspection · 23 December 2026
+
+The [F02 capture](evidence/2026-12-23-F02-simulated-signin.png) shows a visible simulation warning; [IA01](evidence/2026-12-23-IA01-source-date.png) and [FC15](evidence/2026-12-23-FC15-source-date.png) show the fictional source and date. These visual observations do not measure contrast, screen-reader behavior, touch accuracy or reflow on a device.

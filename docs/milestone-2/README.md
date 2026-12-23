@@ -49,7 +49,7 @@
 | Screen | Evidence in the current Figma prototype |
 |---|---|
 | [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352) · *Mi espera con asistencia* | Shows the official case and next action, with an optional *Explícame mi espera* control. |
-| [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441) · *Explicación* | Labels the result as AI, warns that AI may be wrong, and links to the official requirement. The rendered frame does not visibly show the institution or record date; this is open finding H-02. |
+| [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441) · *Explicación* | Labels the result as AI, warns that AI may be wrong, and links to the official requirement. The rendered frame now shows the fictional institution and record date (H-02 corrected in the inspected design). |
 | [IA06](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-484)–[IA12](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-554) · guided questions | Provides questions about missing requirements, status meaning, and surgery date; IA12 separates the document deadline from an unconfirmed surgery date. |
 | [IA02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-577) and [IA14](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1056) · *missing information* | Keep an unreported next step unknown and direct the person to the available record or institutional help. |
 | [IA03](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-603) → [IA10](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-681) / [IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708) · *record updated* | Show the earlier explanation date, the newer record date, and routes to the updated status and explanation. A return path through the official referral can still restore an older status and needs correction. |
@@ -81,7 +81,7 @@ Costs and priorities below are design estimates. The team has not yet measured u
 
 | Level | Contract in the current design | Evidence and boundary |
 |---|---|---|
-| Does on its own, after the user invokes it | Rephrase only administrative fields for the selected fictional case. The intended behavior is to show institution and record date and never fill missing values with a guess. | IA00 opens the feature. IA01 currently warns and links to R02, but the institution and date are not visible in its rendered frame (H-02). Missing data is handled in IA02. |
+| Does on its own, after the user invokes it | Rephrase only administrative fields for the selected fictional case. The intended behavior is to show institution and record date and never fill missing values with a guess. | IA00 opens the feature. IA01 warns, displays the fictional institution and date, and links to R02. The default FC15 response also displays them. Missing data is handled in IA02. |
 | Does and notifies, within the update scenario | When the update scenario is opened, explain that the previous response used the 20 October record and that a 21 October record is available. Offer the updated status and explanation. No push notification or background monitoring is implemented. | [IA03](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-603), [IA10](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-681), and [IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708). The return path through the official requirement must retain the newer case context. |
 | Asks permission | The user chooses whether to request an explanation and may choose a suggested question. Feedback choices remain local in this simulation. Any future transmission of feedback would require a separate, explicit confirmation and explanation of its effect. | [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352), [IA06](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-484), [IA09](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1006), [IA13](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1028), and [IA15](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1042). The feedback screens state that comments are not sent to the hospital. |
 | Never does | Predict or assign a surgery date; change the hospital record; validate a requirement; upload a document; book an appointment; contact the institution; or make clinical recommendations. | The AI flow links back to the official case and requirement. No such action or real service connection exists in the prototype. |
@@ -111,7 +111,7 @@ The [Wizard of Oz protocol](wizard-of-oz-protocol.md) defines the comparison, pa
 - Agree whether the feedback flow should remain local or whether a future service would collect and resolve reports.
 - Review the HAI judgments, especially partial findings and the reasons for Not applicable.
 - Decide which screens and tasks the team will use in the HAI and Wizard of Oz demonstration.
-- Review the three open heuristic findings (H-01 to H-03) and accessibility limits before the live demonstration or any participant session.
+- Review H-01 and H-02 corrections, the open H-03 finding, and accessibility limits before the live demonstration or any participant session.
 - Confirm the proposed six-participant target, the 5/6 exploratory success criterion, and the facilitator/operator and observer.
 
 **AI assistance to record.** ChatGPT/Codex helped compare the current Figma frames with the HAI guidelines, map screen-level evidence, and revise the error matrix and autonomy contract. The findings remain a preliminary design inspection; the team has not confirmed the priorities or completed participant testing.
@@ -125,3 +125,8 @@ The [Wizard of Oz protocol](wizard-of-oz-protocol.md) defines the comparison, pa
 - [Milestone 1 AI Usage Log](../AI_USAGE_LOG.md)
 - ICC612 project rubric, pp. 4–5, and HAI self-audit guide, pp. 2–5 and 8–9.
 - [Amershi et al. (2019), Guidelines for Human–AI Interaction](https://doi.org/10.1145/3290605.3300233)
+
+
+## 8. Reinspection · 23 December 2026
+
+F02 and FC02 now label the simulated sign-in. IA01 and the default FC15 answer display a fictional source and record date. These are visual corrections for H-01 and H-02, pending team and participant review. H-03 remains open: the shared R02 navigation can return the updated scenario to the older IA00 record. [Reinspection evidence](heuristic-evaluation.md#findings) · [AI Usage Log](ai-usage-log.md).

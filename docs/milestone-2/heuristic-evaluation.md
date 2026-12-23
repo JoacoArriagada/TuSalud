@@ -14,15 +14,17 @@ Severity and frequency use the 0–4 scale proposed on the Figma “Plan de prue
 
 | ID | Heuristic | Screen and observation | Severity | Frequency | Mean | Status |
 |---|---|---|---:|---:|---:|---|
-| H-01 | Match to the real world; error prevention | F02 resembles a ClaveÚnica sign-in screen and shows authentication fields, but no visible notice identifies it as a simulation. | 2 | 4 | 3.0 | Open |
-| H-02 | Visibility of system status; explanations | IA01 shows the explanation, an AI warning and a route to the official requirement, but its rendered screen does not show the institution or record date. | 3 | 4 | 3.5 | Open |
+| H-01 | Match to the real world; error prevention | F02 now displays “Simulación · No uses datos reales”; the same notice appears in FC02. | 2 | 4 | 3.0 | Corrected in design; participant review pending |
+| H-02 | Visibility of system status; explanations | IA01 now displays the fictional institution and record date alongside the explanation. The default FC15 answer also displays them. | 3 | 4 | 3.5 | Corrected in design; participant review pending |
 | H-03 | User control; consistency; visibility of status | In the updated-record route, IA11 links to R02. R02’s Estado tab routes to IA00, which shows the earlier 20 Oct record after the 21 Oct update. | 3 | 2 | 2.5 | Open |
 
 ### H-01 · Label the simulated sign-in
 
-F02 has ClaveÚnica branding and RUN/password fields. A participant could mistake the screen for a live service or try to enter real credentials. The current Figma is a simulation and does not connect to ClaveÚnica, but the screen itself should say so.
+**Reinspection, 23 December:** F02 and FC02 now show “Simulación · No uses datos reales”. [Current F02 capture](evidence/2026-12-23-F02-simulated-signin.png) · [Current FC02 capture](evidence/2026-12-23-FC02-simulated-signin.png). The prior annotated image below records the earlier finding.
 
-**Suggested correction:** add a visible, persistent notice such as “Simulación de acceso. No ingreses tus credenciales reales.” Do not ask test participants to enter actual credentials.
+**Original finding:** F02 had ClaveÚnica branding and RUN/password fields without a simulation notice. A participant could mistake it for a live service or try to enter real credentials. The notice has since been added.
+
+**Correction proposed in the original review:** add a visible, persistent notice such as “Simulación de acceso. No ingreses tus credenciales reales.” Do not ask test participants to enter actual credentials.
 
 ![Annotated F02 capture showing the missing simulation notice](evidence/H01-F02-simulated-signin.png)
 
@@ -30,9 +32,11 @@ F02 has ClaveÚnica branding and RUN/password fields. A participant could mistak
 
 ### H-02 · Show the source and date beside the AI explanation
 
-IA01 tells the patient that AI can be wrong and provides a link to the official requirement. In the rendered frame, the institution and record date are not visible beside the explanation. The patient must leave the explanation to check its source and freshness.
+**Reinspection, 23 December:** IA01 and the default FC15 response now show the fictional institution and record date. [Current IA01 capture](evidence/2026-12-23-IA01-source-date.png) · [Current FC15 capture](evidence/2026-12-23-FC15-source-date.png). The prior annotated image below records the earlier finding.
 
-**Suggested correction:** show the institution and update date next to the explanation, for example “Centro Hospitalario Demo · Actualizado el 20 oct 2026”, and retain the official-record link. This finding also corrects the earlier documentation claim that IA01 visibly showed those details.
+**Original finding:** IA01 warned that AI can be wrong and linked to the official requirement, but did not show the institution or record date beside the explanation. Both are now visible in the inspected frame.
+
+**Correction proposed in the original review:** show the institution and record date next to the explanation, for example “Centro Hospitalario Demo · Actualizado el 20 oct 2026”, and retain the official-record link. This finding also corrects the earlier documentation claim that IA01 visibly showed those details.
 
 ![Annotated IA01 capture showing that the institution and record date are not visible](evidence/H02-IA01-source-date.png)
 
@@ -52,21 +56,21 @@ The Figma interaction map confirms this route: IA11 → R02; from R02, Estado op
 
 | Nielsen heuristic | Evidence reviewed | Preliminary result |
 |---|---|---|
-| 1. Visibility of system status | F03 shows the reported stage, last update and next action. IA03 and IA04 provide update and failure messages. | Generally clear in the reviewed frames. H-02 and H-03 remain open. |
-| 2. Match between system and the real world | The main flow uses patient-facing Spanish and names the document, location and deadline. | H-01: the simulated authentication screen may be mistaken for a live service. |
+| 1. Visibility of system status | F03 shows the reported stage, last update and next action. IA03 and IA04 provide update and failure messages. | H-02 is corrected in the inspected design; H-03 remains open. |
+| 2. Match between system and the real world | The main flow uses patient-facing Spanish and names the document, location and deadline. | H-01 is corrected in the inspected frames. Check whether participants understand the label. |
 | 3. User control and freedom | F05 has a labeled return action; AI screens offer routes to the official record or the main case. | Routes are visible. H-03 shows that one return route can restore an older status. |
 | 4. Consistency and standards | F04 labels Pending, Under review and Validated with text, icons and color. | Labels are distinct in the list. Recheck consistency across the updated-record route. |
-| 5. Error prevention | IA02, IA04 and IA05 distinguish missing information, an unavailable explanation and conflicting data. | Recovery choices are visible. H-01 should be addressed before sign-in demonstrations. |
+| 5. Error prevention | IA02, IA04 and IA05 distinguish missing information, an unavailable explanation and conflicting data. | Recovery choices are visible. F02 and FC02 now identify the simulated sign-in. |
 | 6. Recognition rather than recall | F03 shows the next action; F04 lists requirement states; F05 groups submission mode, place and deadline. | Clear in the sampled frames. |
 | 7. Flexibility and efficiency of use | AI is optional and the main status and requirements routes remain available. | No major issue observed in the sampled screens. |
 | 8. Aesthetic and minimalist design | The primary screens use a clear heading, status card and action hierarchy. | No major overload observed in the sampled frames. |
 | 9. Help users recognize, diagnose and recover from errors | IA02, IA04 and IA05 explain the condition and offer a next route. | Recovery is visible in these frames; user comprehension remains untested. |
-| 10. Help and documentation | F03 and F04 expose institutional help; AI states retain access to official information. | Help routes are visible. H-02 weakens source checking inside the explanation. |
+| 10. Help and documentation | F03 and F04 expose institutional help; AI states retain access to official information. | Help routes are visible. IA01 now displays the fictional source and date; comprehension is not yet tested. |
 
 ## Review limitations and next steps
 
 - Ask the team to confirm the findings and provisional scores.
-- Resolve H-01 and H-02 before treating the sign-in and AI explanation as finished.
+- Recheck H-01 and H-02 with the team and during user evaluation; visual corrections are present.
 - Resolve H-03 and repeat the IA11 → R02 → Estado route before demonstrating the updated-record scenario.
 - Reinspect the changed frames and record whether each finding is fixed, still open or not applicable.
 - Keep the “no participant testing” and “no device testing” limitations explicit until those activities occur.

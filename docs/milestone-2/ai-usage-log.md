@@ -8,7 +8,21 @@ ChatGPT/Codex assisted with checking the course requirements, converting instruc
 | AI prototype | Build the approved optional explanation for the current case. Keep *Ver requisitos* as the primary action because official instructions should stay easy to access. Label the explanation and connect it to the official requirement and record date because patients may act on those details. Provide distinct missing-information, update and failure states because each calls for a different recovery action. |
 | HAI baseline | Evaluate the 18 guidelines against observable prototype elements. Record provisional findings based on rendered screens and verified links. Identify what remains incomplete in each partial judgment. Prioritize conflicting administrative information and stale context because their consequences include acting on the wrong instructions. |
 | Updated HAI, error matrix and autonomy contract | Compare the new Figma frames IA00–IA15 and official requirement R02 with the 18 HAI guidelines. Map four scripted error states (missing information, stale record, unavailable explanation, and contradiction), plus the date-clarification risk, to visible recovery controls. Describe the on-demand, update, feedback, and prohibited-action boundaries. Keep costs as estimates, flag the stale-record return path, and state that user/device validation is pending. Team review is still pending. |
-
 | Task 4 · classical heuristics, accessibility and Wizard of Oz | ChatGPT/Codex inspected the rendered Figma frames and targeted interaction routes, drafted a preliminary Nielsen review, recorded three evidence-linked findings, summarized the existing layout samples, and expanded the test protocol. These are design-review outputs only. Team confirmation and device/participant validation remain pending; no participant sessions or accessibility certification are claimed. |
 
 Approval recorded: the user confirmed *Explícame mi espera* as the feature for Milestone 2. The team’s decisions on the prototype revisions and re-audit will be added after review.
+
+
+## Reinspection and corrections · 23 December 2026
+
+**Assistance and authorship.** ChatGPT/Codex reviewed the live Figma, made the changes below and updated the audit documents at the user's request. These are documented design choices, not evidence of team approval or participant findings. Team review and user testing remain pending.
+
+| Assisted artifact | Instruction, observed result and rationale |
+|---|---|
+| Simulated access · F02 and FC02 | Add “Simulación · No uses datos reales” to both access screens. The ClaveÚnica-like form was otherwise easy to mistake for a real login; preserving the existing layout keeps the route recognizable. [F02 capture](evidence/2026-12-23-F02-simulated-signin.png) · [FC02 capture](evidence/2026-12-23-FC02-simulated-signin.png). |
+| AI explanation · IA01 | Add the fictional “Centro Hospitalario Demo” and “Registro del 20 oct 2026” to the explanation card. Keep the official requirement link so the patient can verify the information. [IA01 capture](evidence/2026-12-23-IA01-source-date.png). |
+| Full flow · FC15 | Restore the same fictional source and record date to the default “¿Qué me falta?” answer, matching the other answer states. This helps users identify the basis of the displayed response. [FC15 capture](evidence/2026-12-23-FC15-source-date.png). |
+| HAI and heuristic reinspection | Mark H-01 and H-02 as corrected in the inspected design, retain the earlier annotated images as historical evidence, and leave G11/G12 partial and H-03 open because the shared official requirement still returns to the earlier record. No user or device outcome is inferred from a screenshot. |
+| Accessibility and evaluation plan | Add a note describing the visual reinspection, retain unmeasured contrast and assistive-technology checks as pending, and update the Wizard of Oz protocol without inventing sessions or results. |
+
+**Decision status.** The user asked for the corrections and log update. The wider team has not yet reviewed or accepted the findings and priorities. The earlier restriction on AI-assisted low-fidelity work remains disclosed in the Milestone 1 log.

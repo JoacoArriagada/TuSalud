@@ -17,7 +17,7 @@ Use the current fictional Tu Salud case and compare:
 
 The main task is the same in both conditions. Alternate the order to reduce order effects: P01, P03 and P05 start with official-only; P02, P04 and P06 start with AI. This is an exploratory within-subject comparison. Because the same fictional case appears twice, participants may remember answers; note this limitation when interpreting the comparison.
 
-The revised Figma prototype contains known open findings H-01 (simulation label), H-02 (source/date visibility) and H-03 (stale return path). The team should decide whether to fix them before sessions. If they remain, tell participants the login is simulated, do not collect credentials, and record those behaviors as prototype defects. Do not describe the route as safe or complete while H-03 remains open.
+F02 and FC02 now label the simulated sign-in (H-01); IA01 and the default FC15 response now show a fictional source and record date (H-02). H-03, the stale return path, remains open. Tell participants the login is simulated, do not collect credentials, and record any remaining defects. Do not describe the route as safe or complete while H-03 remains open.
 
 ## 3. Participants and roles
 
@@ -80,7 +80,7 @@ The operator uses the exact relevant Figma screen and does not invent extra medi
 
 | Scenario | Figma state | Expected understanding |
 |---|---|---|
-| Normal explanation | IA01 | The explanation is an AI summary; verify the requirement in the official record. H-02 remains open until the institution and record date are visible in the rendered explanation. |
+| Normal explanation | IA01 | The explanation is an AI summary; verify the requirement in the official record. IA01 now shows the fictional institution and record date; user comprehension remains to be checked. |
 | No reported next step | IA02 or IA14 | The institution has not reported the next step. The AI must not invent one; review available data or institutional help. |
 | Updated record | IA03 → IA10 or IA11 | A newer record exists. Compare dates and choose the newer record. H-03 remains an open defect if the route returns to IA00’s older status. |
 | Explanation unavailable | IA04 | The explanation failed, but the official status is available; retry is optional. |
