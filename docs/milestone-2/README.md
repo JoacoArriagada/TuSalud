@@ -8,12 +8,12 @@
 |---|---|---|
 | Corrected Milestone 1 | The new Figma file contains the main flow and revised access, contact, postponement, and requirement-detail screens described in Section 1.1. | The repository's high-fidelity PDF and ten screenshot files (five main-flow and five complementary screens) have been refreshed from the new Figma. Review on a physical device remains pending. |
 | One AI feature | *Explícame mi espera* is the selected feature in the primary status flow. The scope, inputs and outputs are defined in Section 2. | The navigable prototype and initial design evidence are linked in Section 2. On-device review is pending. |
-| HAI self-audit | The current Figma prototype has a preliminary screen-level assessment of all 18 HAI guidelines in [hai-self-audit.md](hai-self-audit.md). | Review the judgments with the team, resolve the stale-record return path, and test the remaining design questions with users. |
+| HAI self-audit | The Figma prototype has a screen-level assessment of all 18 HAI guidelines in [hai-self-audit.md](hai-self-audit.md). The user reported team approval of this audit and the Figma changes on 23 December 2026. | Resolve the stale-record return path and test the remaining design questions with users. |
 | Error and uncertainty | Four scripted uncertainty and error states (IA02–IA05) and a separate date-ambiguity check (IA12) are mapped below. Impact levels are design estimates. | Demonstrate at least three states and validate the estimated costs through evaluation. |
 | Autonomy contract | The levels below map the current on-demand explanation, record-update notice, local feedback flow, and prohibited actions to Figma evidence. | Confirm the boundaries with the team; the current prototype is a simulation and has no live AI or data connection. |
 | Classical heuristic and accessibility evaluations | Preliminary AI-assisted reviews are in [heuristic-evaluation.md](heuristic-evaluation.md) and [accessibility-evaluation.md](accessibility-evaluation.md), with three annotated captures. | Team validation, prototype corrections, contrast measurement, assistive-technology and device checks, and re-audit remain pending. |
 | AI evaluation plan | A runnable but not yet executed protocol is in [wizard-of-oz-protocol.md](wizard-of-oz-protocol.md). The Figma proposal uses six participants and a 5/6 exploratory target. | Confirm the participant plan and team roles. Conduct sessions only after deciding how to handle the open prototype findings; report anonymized observations if sessions take place. |
-| AI Usage Log | The Milestone 2 log now records assistance with the current Figma evidence, HAI assessment, error matrix, and autonomy contract. | Add the team's accepted or revised decisions after review, with at least three reasoned decisions per assisted artifact and evidence of the team's involvement. |
+| AI Usage Log | The [Milestone 2 log](ai-usage-log.md) records assisted artifacts and design decisions. The user reported that the team approved the log on 23 December 2026. | Keep the decision trace current as the work changes; record additional team decisions only when supplied. |
 | Presentation and submission | [English presentation PDF draft](presentacion-hito-2-borrador.pdf), [Spanish pitch PDF](pitch-hito-2.pdf), [Canva presentation](https://www.canva.com/d/rEmkkjaK34AjoDP), [Canva pitch](https://www.canva.com/d/L-eWuJYpr0VbsMa), and [timed run-of-show](presentation-and-pitch.md). | Rehearse the live Figma demonstration and pitch against the time limits. Review the draft presentation's numbering and confirm the exported PDFs match the latest approved designs. |
 
 ### 1.1 Milestone 1 feedback and correction record
@@ -109,12 +109,12 @@ The [Wizard of Oz protocol](wizard-of-oz-protocol.md) defines the comparison, pa
 
 - Confirm the error priorities and the return-path issue in E2 before the live demonstration.
 - Agree whether the feedback flow should remain local or whether a future service would collect and resolve reports.
-- Review the HAI judgments, especially partial findings and the reasons for Not applicable.
+- Apply the team-reviewed HAI judgments and update them when the design changes, especially partial findings and the reasons for Not applicable.
 - Decide which screens and tasks the team will use in the HAI and Wizard of Oz demonstration.
 - Review H-01 and H-02 corrections, the open H-03 finding, and accessibility limits before the live demonstration or any participant session.
 - Confirm the proposed six-participant target, the 5/6 exploratory success criterion, and the facilitator/operator and observer.
 
-**AI assistance to record.** ChatGPT/Codex helped compare the current Figma frames with the HAI guidelines, map screen-level evidence, and revise the error matrix and autonomy contract. The findings remain a preliminary design inspection; the team has not confirmed the priorities or completed participant testing.
+**Design inspection.** The user reports team approval of the Figma changes, HAI audit, and AI Usage Log. The stale-record issue remains open and participant testing has not been completed. Assistance and design decisions are documented in the [AI Usage Log](ai-usage-log.md).
 
 ## Project sources
 
@@ -129,4 +129,4 @@ The [Wizard of Oz protocol](wizard-of-oz-protocol.md) defines the comparison, pa
 
 ## 8. Reinspection · 23 December 2026
 
-F02 and FC02 now label the simulated sign-in. IA01 and the default FC15 answer display a fictional source and record date. These are visual corrections for H-01 and H-02, pending team and participant review. H-03 remains open: the shared R02 navigation can return the updated scenario to the older IA00 record. [Reinspection evidence](heuristic-evaluation.md#findings) · [AI Usage Log](ai-usage-log.md).
+F02 and FC02 now label the simulated sign-in. IA01 and the default FC15 answer display a fictional source and record date. These are visual corrections for H-01 and H-02, approved by the team according to the user and still pending participant review. H-03 remains open: the shared R02 navigation can return the updated scenario to the older IA00 record. [Reinspection evidence](heuristic-evaluation.md#findings) · [AI Usage Log](ai-usage-log.md).
