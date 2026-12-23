@@ -1,6 +1,6 @@
 # Tu Salud | Milestone 2
 
-**ICC612 — User Experience Design, 2026/2.** The current Figma file contains the Hito 2 main flow, revised mobile screens, and the *Explícame mi espera* simulation. This working document links to the current design and its initial HAI inspection; device and participant validation remain pending.
+**ICC612 — User Experience Design, 2026/2.** The current Figma file contains the Hito 2 main flow, revised mobile screens, and the *Explícame mi espera* simulation. This working document links to the current design, its initial HAI inspection, and the [participant feedback reported by the team](usability-participant-feedback.md).
 
 ## 1. Milestone 2 deliverables
 
@@ -30,7 +30,7 @@
 | C4 · Value Proposition Canvas, personas and benchmark rated *Regular* | The feedback gives a shared rating and recognizes the benchmark's local public-sector comparison in R2. The personas remain based on the course scenario and stated assumptions. | Trace each Canvas job and pain to the relevant value proposition and screen. Keep persona assumptions visible and cite evidence only when it exists. Check the benchmark appendix against the required exploration criteria, annotated captures, idea map and comparison. Record any more specific feedback if the team has it. |
 | Milestone 2 presentation | The feedback asks for greater emphasis on the main flow and the evolution of the interfaces. It recognizes the problem framing, interface consistency, scoped solution, benchmark context, AI Usage Log and timekeeping. | Present the main journey first and show a short before/after sequence. Use UI14 and UI25 to explain how visual order affects comprehension and navigation. Use one representative AI error to demonstrate recovery and user control. |
 
-**Evidence in the current repository.** The current Figma includes the corrected five-screen main route, revised interruption and postponement states, and the AI-assisted flow. The [high-fidelity annex](../surface/hi-fi-interfaces.pdf) now contains 10 screens: F01–F05 from *Flujo principal*, plus E02 (history), E03 (stage meaning), H01 (institutional help), R03 (received requirement), and E04 (waiting without tasks). They span three pages, with four captures on each of the first two and two on the last. The [interface-evolution appendix](../interface-evolution.pdf) includes the Hito 2 correction map. Figma paths were reviewed; device and participant testing remain pending.
+**Evidence in the current repository.** The current Figma includes the corrected five-screen main route, revised interruption and postponement states, and the AI-assisted flow. The [high-fidelity annex](../surface/hi-fi-interfaces.pdf) now contains 10 screens: F01–F05 from *Flujo principal*, plus E02 (history), E03 (stage meaning), H01 (institutional help), R03 (received requirement), and E04 (waiting without tasks). They span three pages, with four captures on each of the first two and two on the last. The [interface-evolution appendix](../interface-evolution.pdf) includes the Hito 2 correction map. Figma paths were reviewed. The team also reported exploratory participant feedback, documented [here](usability-participant-feedback.md); the devices and exact flows used have not yet been specified.
 
 [Open the current Tu Salud Figma design](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=0-1)
 
@@ -63,7 +63,7 @@
 - [Missing information](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-577) · [Case updated](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-603) · [Explanation unavailable](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-629) · [Contradictory data](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-655) · [Report a problem](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-1006).
 - [Editable Figma design](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=1-4) · [AI-flow prototype](https://www.figma.com/proto/iRcdMm1hPWzEE3d0hUqB4n?node-id=7-352) · [Current HAI self-audit](hai-self-audit.md) · [AI Usage Log for Milestone 2](ai-usage-log.md) · [High-fidelity PDF](../surface/hi-fi-interfaces.pdf) · [Interface evolution PDF](../interface-evolution.pdf).
 
-The prototype uses scripted outputs and fictional case data; it has no live model or hospital connection. The primary route shows the revised requirement detail. The AI simulation is on *Funcionalidad con IA*. The updated HAI audit and matrices map directly to its current frames. The updated-record return was changed in the interaction map; a live walkthrough, verification on a physical device and participant sessions remain pending.
+The prototype uses scripted outputs and fictional case data; it has no live model or hospital connection. The primary route shows the revised requirement detail. The AI simulation is on *Funcionalidad con IA*. The updated HAI audit and matrices map directly to its current frames. The updated-record return was changed in the interaction map; a live walkthrough and verification on a physical device remain pending. The team reported separate exploratory participant feedback; its relationship to the planned AI protocol has not been established.
 
 ## 3. Error and uncertainty matrix
 
@@ -97,13 +97,13 @@ The [current HAI self-audit](hai-self-audit.md) contains a preliminary judgment 
 | Missing versus conflicting data | [IA02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-577), [IA14](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1056), [IA05](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-655) | Confirm that users distinguish “no next step reported” from contradictory information and find the official route. |
 | Record freshness and context | [IA03](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-603), [IA10](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-681), [IA11](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-708), [R02](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-804) | The return controls are configured to preserve the updated context; repeat the full update walkthrough live. |
 | Source, date, and user control | [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441), [IA12](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-554), [IA09](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1006), [IA13](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-1028) | Test whether users can identify the institution's source, distinguish document and surgery dates, and understand that feedback is not sent. |
-| Comprehension and accessibility | [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352), [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441), [IA04](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-629) | Review on device with the planned target users, screen sizes, enlarged text, and assistive technology. No field results are available. |
+| Comprehension and accessibility | [IA00](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-352), [IA01](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-441), [IA04](https://www.figma.com/design/iRcdMm1hPWzEE3d0hUqB4n/Tu-Salud?node-id=7-629) | Review on device with target users, screen sizes, enlarged text, and assistive technology. See the [reported participant feedback](usability-participant-feedback.md) for the text-size observation. |
 
-For each design change, retain the affected screen/control, linked error and estimated cost, decision, and revised HAI judgment. The planned user evaluation has not been completed.
+For each design change, retain the affected screen/control, linked error and estimated cost, decision, and revised HAI judgment. Completion of the planned AI-specific user evaluation has not been established.
 
 ## 6. AI evaluation plan
 
-The [Wizard of Oz protocol](wizard-of-oz-protocol.md) defines the comparison, participant target, scripted responses, observation measures and blank record sheet. It compares the official-only route with the optional AI explanation and alternates the order. The current Figma page proposes six participants and a 5-of-6 exploratory success target; the team must confirm both before recruiting. No sessions or participant observations have been completed.
+The [Wizard of Oz protocol](wizard-of-oz-protocol.md) defines the comparison, participant target, scripted responses, observation measures and blank record sheet. It compares the official-only route with the optional AI explanation and alternates the order. The current Figma page proposes six participants and a 5-of-6 exploratory success target; the team must confirm both before recruiting. The team reported separate exploratory feedback from five participants; it has not confirmed that those sessions followed this protocol.
 
 ## 7. Team decisions to confirm
 
@@ -114,7 +114,7 @@ The [Wizard of Oz protocol](wizard-of-oz-protocol.md) defines the comparison, pa
 - Review H-01 and H-02 corrections, verify the revised H-03 route, and assess accessibility limits before the live demonstration or any participant session.
 - Confirm the proposed six-participant target, the 5/6 exploratory success criterion, and the facilitator/operator and observer.
 
-**Design inspection.** The user reports team approval of the Figma changes, HAI audit, and AI Usage Log. The stale-record correction awaits a live walkthrough and participant testing has not been completed. Assistance and design decisions are documented in the [AI Usage Log](ai-usage-log.md).
+**Design inspection.** The user reports team approval of the Figma changes, HAI audit, and AI Usage Log. The stale-record correction awaits a live walkthrough and completion of the planned AI-specific participant evaluation has not been established. Assistance and design decisions are documented in the [AI Usage Log](ai-usage-log.md).
 
 ## Project sources
 
@@ -129,4 +129,4 @@ The [Wizard of Oz protocol](wizard-of-oz-protocol.md) defines the comparison, pa
 
 ## 8. Reinspection · 23 December 2026
 
-F02 and FC02 now label the simulated sign-in. IA01 and the default FC15 answer display a fictional source and record date. These are visual corrections for H-01 and H-02, approved by the team according to the user and still pending participant review. H-03 was revised: the R02/R01 Estado controls now branch based on the updated-record context; live execution remains to be checked. [Reinspection evidence](heuristic-evaluation.md#findings) · [AI Usage Log](ai-usage-log.md).
+F02 and FC02 now label the simulated sign-in. IA01 and the default FC15 answer display a fictional source and record date. These are visual corrections for H-01 and H-02, approved by the team according to the user and with no confirmation yet that these specific corrections were reviewed by participants. H-03 was revised: the R02/R01 Estado controls now branch based on the updated-record context; live execution remains to be checked. [Reinspection evidence](heuristic-evaluation.md#findings) · [AI Usage Log](ai-usage-log.md).
