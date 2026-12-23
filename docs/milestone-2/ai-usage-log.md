@@ -2,6 +2,10 @@
 
 ChatGPT/Codex assisted with checking the course requirements, converting instructor feedback into design changes, authoring the Figma review prototype, and preparing and updating the HAI inspection. The AI shown in the product prototype uses scripted outputs. This log describes AI assistance in producing the project artifacts.
 
+## Course policy and scope of assistance
+
+The course rubric, page 1, generally permits generative AI with disclosure and a reasoned decision trace. For Milestone 1 it limits assistance to iteration of high-fidelity interfaces; using AI to transfer the team's sketches to digital low-fidelity wireframes is disclosed in the [Milestone 1 log](../AI_USAGE_LOG.md) and was noted in the instructor's evaluation. Milestone 2 also makes AI an object of design. The rubric does not provide a separate, explicit authorization or prohibition for AI assistance on each Milestone 2 audit or evaluation artifact; the uses below are disclosed as they occurred, subject to any additional instructor instructions. Disclosure alone does not establish compliance or replace the team's own review.
+
 | Assisted artifact | Instruction and decisions |
 |---|---|
 | HD corrections | Use the instructor feedback and the existing design system. Distinguish retry from return to welcome because the original controls had different destinations. Move postponement guidance into the opening viewport because the original messages were below the visible area. Keep the missing-contact explanation and give the patient a route to their case instead of adding an unverified contact. |
